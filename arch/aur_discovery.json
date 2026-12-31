@@ -7,9 +7,9 @@
     "LastModified": 1798461808,
     "Maintainer": "CxByte",
     "Name": "ladybird-bin",
-    "NumVotes": 22,
+    "NumVotes": 23,
     "PackageBase": "ladybird-bin",
-    "Popularity": 12.98357,
+    "Popularity": 13.004599,
     "URL": "https://ladybird.org",
     "Version": "2026.52.1-1"
    },
@@ -55,9 +55,9 @@
     "LastModified": 1798520639,
     "Maintainer": "Larvey",
     "Name": "zen-browser-bin",
-    "NumVotes": 348,
+    "NumVotes": 349,
     "PackageBase": "zen-browser-bin",
-    "Popularity": 6.785447,
+    "Popularity": 7.466184,
     "URL": "https://github.com/zen-browser/desktop",
     "Version": "1.28b-2"
    },
@@ -86,28 +86,16 @@
     "Version": "0.23.2-2"
    },
    {
-    "Description": "Local UI to run and train LLMs and diffusion models",
-    "FirstSubmitted": 1787043772,
-    "LastModified": 1798547468,
-    "Maintainer": "SelfRef",
-    "Name": "unsloth-bin",
-    "NumVotes": 10,
-    "PackageBase": "unsloth-bin",
-    "Popularity": 6.051771,
-    "URL": "https://github.com/unslothai/unsloth",
-    "Version": "0.1.943.beta-1"
-   },
-   {
     "Description": "Strata Terminal: run big AI models locally with an OpenAI/Anthropic-compatible API (prebuilt)",
     "FirstSubmitted": 1792903278,
-    "LastModified": 1798616115,
+    "LastModified": 1798703099,
     "Maintainer": "duanluan",
     "Name": "strata-terminal-bin",
     "NumVotes": 8,
     "PackageBase": "strata-terminal-bin",
     "Popularity": 5.648192,
     "URL": "https://github.com/Niko1221/Strata",
-    "Version": "0.1.98-1"
+    "Version": "0.1.99-1"
    },
    {
     "Description": "Web browser that blocks ads and trackers by default (binary release)",
@@ -122,16 +110,40 @@
     "Version": "1:1.101.68-1"
    },
    {
-    "Description": "Yet another remote desktop software, written in Rust. Works out of the box, no configuration required.",
-    "FirstSubmitted": 1624771014,
-    "LastModified": 1797174393,
-    "Maintainer": "kuhtoxo",
-    "Name": "rustdesk-bin",
-    "NumVotes": 179,
-    "PackageBase": "rustdesk-bin",
-    "Popularity": 5.035565,
-    "URL": "https://github.com/rustdesk/rustdesk",
-    "Version": "1.5.5-2"
+    "Description": "Feature rich, native desktop, YouTube Music client. Tauri + Rust + SvelteKit, ad-free playback through libmpv, Last.fm scrobbling and Discord Rich Presence, no Electron.",
+    "FirstSubmitted": 1787327548,
+    "LastModified": 1798379658,
+    "Maintainer": "xiryuu",
+    "Name": "limusic-bin",
+    "NumVotes": 10,
+    "PackageBase": "limusic-bin",
+    "Popularity": 5.416557,
+    "URL": "https://github.com/SimoHypers/limusic",
+    "Version": "2.0.1-1"
+   },
+   {
+    "Description": "Local UI to run and train LLMs and diffusion models",
+    "FirstSubmitted": 1787043772,
+    "LastModified": 1798715686,
+    "Maintainer": "SelfRef",
+    "Name": "unsloth-bin",
+    "NumVotes": 10,
+    "PackageBase": "unsloth-bin",
+    "Popularity": 5.248724,
+    "URL": "https://github.com/unslothai/unsloth",
+    "Version": "0.1.944.beta-1"
+   },
+   {
+    "Description": "Supervise multiple coding agents in one terminal",
+    "FirstSubmitted": 1776749641,
+    "LastModified": 1791997262,
+    "Maintainer": "czyt",
+    "Name": "herdr-bin",
+    "NumVotes": 22,
+    "PackageBase": "herdr-bin",
+    "Popularity": 4.872106,
+    "URL": "https://github.com/herdrdev/herdr",
+    "Version": "0.9.5-1"
    },
    {
     "Description": "Binary releases of VS Code without MS branding/telemetry/licensing.",
@@ -170,18 +182,6 @@
     "Version": "2.22.4-1"
    },
    {
-    "Description": "Feature rich, native desktop, YouTube Music client. Tauri + Rust + SvelteKit, ad-free playback through libmpv, Last.fm scrobbling and Discord Rich Presence, no Electron.",
-    "FirstSubmitted": 1787327548,
-    "LastModified": 1798379658,
-    "Maintainer": "xiryuu",
-    "Name": "limusic-bin",
-    "NumVotes": 9,
-    "PackageBase": "limusic-bin",
-    "Popularity": 4.781254,
-    "URL": "https://github.com/SimoHypers/limusic",
-    "Version": "2.0.1-1"
-   },
-   {
     "Description": "Official Epic Games Store launcher (Preview)",
     "FirstSubmitted": 1791996796,
     "LastModified": 1797631697,
@@ -204,18 +204,6 @@
     "Popularity": 4.663564,
     "URL": "https://zapfast.rocks",
     "Version": "0.23.0-1"
-   },
-   {
-    "Description": "A new bootable USB solution",
-    "FirstSubmitted": 1589868885,
-    "LastModified": 1796856862,
-    "Maintainer": "DuckSoft",
-    "Name": "ventoy-bin",
-    "NumVotes": 467,
-    "PackageBase": "ventoy-bin",
-    "Popularity": 4.50702,
-    "URL": "http://www.ventoy.net",
-    "Version": "1.1.19-2"
    },
    {
     "Description": "EN-US // Betterbird is a fine-tuned version of Mozilla Thunderbird, Thunderbird on steroids, if you will.",
@@ -242,6 +230,18 @@
     "Version": "1:GE_Proton11_20-1"
    },
    {
+    "Description": "Native desktop workspace for terminals and coding agents that keep running",
+    "FirstSubmitted": 1793304041,
+    "LastModified": 1798182121,
+    "Maintainer": "Qingxu",
+    "Name": "herdr-app-bin",
+    "NumVotes": 10,
+    "PackageBase": "herdr-app-bin",
+    "Popularity": 4.445769,
+    "URL": "https://herdr.dev",
+    "Version": "0.1.21-2"
+   },
+   {
     "Description": "Run Minecraft Bedrock for Windows on Linux with native Microsoft identity and multiplayer",
     "FirstSubmitted": 1784313567,
     "LastModified": 1798556145,
@@ -254,40 +254,28 @@
     "Version": "3.0.5-1"
    },
    {
-    "Description": "Supervise multiple coding agents in one terminal",
-    "FirstSubmitted": 1776749641,
-    "LastModified": 1791997262,
-    "Maintainer": "czyt",
-    "Name": "herdr-bin",
-    "NumVotes": 21,
-    "PackageBase": "herdr-bin",
-    "Popularity": 4.333699,
-    "URL": "https://github.com/herdrdev/herdr",
-    "Version": "0.9.5-1"
+    "Description": "Yet another remote desktop software, written in Rust. Works out of the box, no configuration required.",
+    "FirstSubmitted": 1624771014,
+    "LastModified": 1797174393,
+    "Maintainer": "kuhtoxo",
+    "Name": "rustdesk-bin",
+    "NumVotes": 178,
+    "PackageBase": "rustdesk-bin",
+    "Popularity": 4.367364,
+    "URL": "https://github.com/rustdesk/rustdesk",
+    "Version": "1.5.5-2"
    },
    {
     "Description": "A fast, native Microsoft Teams chat client written in Rust with GPUI (pre-built binary)",
     "FirstSubmitted": 1796380338,
-    "LastModified": 1798372228,
+    "LastModified": 1798645501,
     "Maintainer": "nagar",
     "Name": "rusty-teams-bin",
     "NumVotes": 5,
     "PackageBase": "rusty-teams-bin",
     "Popularity": 4.028819,
     "URL": "https://github.com/danieldaeschle/rusty-teams",
-    "Version": "0.12.0-2"
-   },
-   {
-    "Description": "Open-source parametric 3D CAD (binary release)",
-    "FirstSubmitted": 1792189567,
-    "LastModified": 1798549443,
-    "Maintainer": "FrogSnot",
-    "Name": "solidcraft-bin",
-    "NumVotes": 7,
-    "PackageBase": "solidcraft-bin",
-    "Popularity": 4.022407,
-    "URL": "https://github.com/tangency-labs/solidcraft",
-    "Version": "0.77.0-1"
+    "Version": "0.13.0-1"
    },
    {
     "Description": "An open source desktop YouTube player built with privacy in mind.",
@@ -314,16 +302,16 @@
     "Version": "9.3.10-1"
    },
    {
-    "Description": "Native desktop workspace for terminals and coding agents that keep running",
-    "FirstSubmitted": 1793304041,
-    "LastModified": 1798182121,
-    "Maintainer": "Qingxu",
-    "Name": "herdr-app-bin",
-    "NumVotes": 9,
-    "PackageBase": "herdr-app-bin",
-    "Popularity": 3.795452,
-    "URL": "https://herdr.dev",
-    "Version": "0.1.21-2"
+    "Description": "A new bootable USB solution",
+    "FirstSubmitted": 1589868885,
+    "LastModified": 1796856862,
+    "Maintainer": "DuckSoft",
+    "Name": "ventoy-bin",
+    "NumVotes": 467,
+    "PackageBase": "ventoy-bin",
+    "Popularity": 3.909021,
+    "URL": "http://www.ventoy.net",
+    "Version": "1.1.19-2"
    },
    {
     "Description": "Arduino prototyping platform IDE, rewrite based on the Theia IDE framework.",
@@ -372,6 +360,30 @@
     "Popularity": 3.491593,
     "URL": "https://github.com/storytold/wordcraft",
     "Version": "0.22.0-1"
+   },
+   {
+    "Description": "Open-source parametric 3D CAD (binary release)",
+    "FirstSubmitted": 1792189567,
+    "LastModified": 1798646663,
+    "Maintainer": "FrogSnot",
+    "Name": "solidcraft-bin",
+    "NumVotes": 7,
+    "PackageBase": "solidcraft-bin",
+    "Popularity": 3.488707,
+    "URL": "https://github.com/tangency-labs/solidcraft",
+    "Version": "0.78.0-1"
+   },
+   {
+    "Description": "A native, local-first alternative to Logitech Options+",
+    "FirstSubmitted": 1781538658,
+    "LastModified": 1798637065,
+    "Maintainer": "njkevlani",
+    "Name": "openlogi-bin",
+    "NumVotes": 13,
+    "PackageBase": "openlogi-bin",
+    "Popularity": 3.453219,
+    "URL": "https://github.com/AprilNEA/OpenLogi",
+    "Version": "v0.9.1-1"
    },
    {
     "Description": "Prism Launcher fork with integrated support for Ely.by accounts (formerly ElyPrismLauncher, binary version)",
@@ -459,30 +471,6 @@
     "Version": "3.0.3-1"
    },
    {
-    "Description": "Shelly: A Modern Arch Package Manager (prebuilt binary)",
-    "FirstSubmitted": 1773023692,
-    "LastModified": 1798001169,
-    "Maintainer": "ZoeyErinBauer",
-    "Name": "shelly-bin",
-    "NumVotes": 29,
-    "PackageBase": "shelly-bin",
-    "Popularity": 3.140918,
-    "URL": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-    "Version": "3.4.4-2"
-   },
-   {
-    "Description": "Optional native Flatpak backend for Shelly (prebuilt binary)",
-    "FirstSubmitted": 1773023692,
-    "LastModified": 1798001169,
-    "Maintainer": "ZoeyErinBauer",
-    "Name": "shelly-flatpak-backend-bin",
-    "NumVotes": 29,
-    "PackageBase": "shelly-bin",
-    "Popularity": 3.140918,
-    "URL": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-    "Version": "3.4.4-2"
-   },
-   {
     "Description": "Minimal CLI coding agent by Mistral (binary release)",
     "FirstSubmitted": 1790211877,
     "LastModified": 1798371368,
@@ -507,18 +495,6 @@
     "Version": "3.70.2-1"
    },
    {
-    "Description": "Privacy-focused web browser developed by Mullvad VPN and the Tor Project",
-    "FirstSubmitted": 1680533895,
-    "LastModified": 1796800827,
-    "Maintainer": "tarball",
-    "Name": "mullvad-browser-bin",
-    "NumVotes": 85,
-    "PackageBase": "mullvad-browser-bin",
-    "Popularity": 2.991076,
-    "URL": "https://mullvad.net/en/browser",
-    "Version": "16.0.4-1"
-   },
-   {
     "Description": "A secure and free password manager for all of your devices.",
     "FirstSubmitted": 1730236091,
     "LastModified": 1797628929,
@@ -529,18 +505,6 @@
     "Popularity": 2.950448,
     "URL": "https://bitwarden.com",
     "Version": "2026.11.2-1"
-   },
-   {
-    "Description": "DeepSeek Harness CLI and agent harness",
-    "FirstSubmitted": 1786627435,
-    "LastModified": 1798554607,
-    "Maintainer": "Aromatic",
-    "Name": "deepseek-harness-bin",
-    "NumVotes": 14,
-    "PackageBase": "deepseek-harness-bin",
-    "Popularity": 2.92747,
-    "URL": "https://github.com/deepseek-ai/deepseek-harness",
-    "Version": "0.4.0rc.2-1"
    },
    {
     "Description": "Coding agent CLI with read, bash, edit, write tools and session management (prebuilt binary)",
@@ -579,6 +543,30 @@
     "Version": "2026.914.233613-1"
    },
    {
+    "Description": "Shelly: A Modern Arch Package Manager (prebuilt binary)",
+    "FirstSubmitted": 1773023692,
+    "LastModified": 1798001169,
+    "Maintainer": "ZoeyErinBauer",
+    "Name": "shelly-bin",
+    "NumVotes": 29,
+    "PackageBase": "shelly-bin",
+    "Popularity": 2.724138,
+    "URL": "https://github.com/Seafoam-Labs/Shelly-ALPM",
+    "Version": "3.4.4-2"
+   },
+   {
+    "Description": "Optional native Flatpak backend for Shelly (prebuilt binary)",
+    "FirstSubmitted": 1773023692,
+    "LastModified": 1798001169,
+    "Maintainer": "ZoeyErinBauer",
+    "Name": "shelly-flatpak-backend-bin",
+    "NumVotes": 29,
+    "PackageBase": "shelly-bin",
+    "Popularity": 2.724138,
+    "URL": "https://github.com/Seafoam-Labs/Shelly-ALPM",
+    "Version": "3.4.4-2"
+   },
+   {
     "Description": "Native Spotify client",
     "FirstSubmitted": 1789398977,
     "LastModified": 1798186635,
@@ -615,28 +603,28 @@
     "Version": "10.0.0-1"
    },
    {
-    "Description": "A native, local-first alternative to Logitech Options+",
-    "FirstSubmitted": 1781538658,
-    "LastModified": 1793903210,
-    "Maintainer": "njkevlani",
-    "Name": "openlogi-bin",
-    "NumVotes": 12,
-    "PackageBase": "openlogi-bin",
-    "Popularity": 2.610548,
-    "URL": "https://github.com/AprilNEA/OpenLogi",
-    "Version": "v0.9.0-1"
+    "Description": "Privacy-focused web browser developed by Mullvad VPN and the Tor Project",
+    "FirstSubmitted": 1680533895,
+    "LastModified": 1796800827,
+    "Maintainer": "tarball",
+    "Name": "mullvad-browser-bin",
+    "NumVotes": 85,
+    "PackageBase": "mullvad-browser-bin",
+    "Popularity": 2.594529,
+    "URL": "https://mullvad.net/en/browser",
+    "Version": "16.0.4-1"
    },
    {
     "Description": "User friendly sideloader",
     "FirstSubmitted": 1764843731,
-    "LastModified": 1798345274,
+    "LastModified": 1798689497,
     "Maintainer": "heddxh",
     "Name": "iloader-bin",
     "NumVotes": 11,
     "PackageBase": "iloader-bin",
     "Popularity": 2.59161,
     "URL": "https://github.com/nab138/iloader",
-    "Version": "2.4.8-1"
+    "Version": "2.4.8-2"
    },
    {
     "Description": "OpenCode desktop client",
@@ -653,26 +641,38 @@
    {
     "Description": "Nightly desktop control surface for local coding agents",
     "FirstSubmitted": 1776470037,
-    "LastModified": 1798619113,
+    "LastModified": 1798712523,
     "Maintainer": "maria_rcks",
     "Name": "t3code-nightly-bin",
     "NumVotes": 9,
     "PackageBase": "t3code-nightly-bin",
     "Popularity": 2.555668,
     "URL": "https://github.com/pingdotgg/t3code",
-    "Version": "0.1.19_nightly.20261230.7019-1"
+    "Version": "0.1.19_nightly.20261231.7071-1"
+   },
+   {
+    "Description": "DeepSeek Harness CLI and agent harness",
+    "FirstSubmitted": 1786627435,
+    "LastModified": 1798554607,
+    "Maintainer": "Aromatic",
+    "Name": "deepseek-harness-bin",
+    "NumVotes": 14,
+    "PackageBase": "deepseek-harness-bin",
+    "Popularity": 2.539902,
+    "URL": "https://github.com/deepseek-ai/deepseek-harness",
+    "Version": "0.4.0rc.2-1"
    },
    {
     "Description": "Coding agent with the IDE wired in (release binary)",
     "FirstSubmitted": 1774258556,
-    "LastModified": 1798586437,
+    "LastModified": 1798668037,
     "Maintainer": "bjin",
     "Name": "oh-my-pi-bin",
     "NumVotes": 14,
     "PackageBase": "oh-my-pi-bin",
     "Popularity": 2.534268,
     "URL": "https://omp.sh/",
-    "Version": "19.9.0-1"
+    "Version": "19.9.1-1"
    },
    {
     "Description": "G-code generator for 3D printers",
@@ -713,14 +713,14 @@
    {
     "Description": "Next-gen IDE for parallel agentic development",
     "FirstSubmitted": 1795310553,
-    "LastModified": 1798570236,
+    "LastModified": 1798716928,
     "Maintainer": "renanbs",
     "Name": "orca-ade-bin",
     "NumVotes": 6,
     "PackageBase": "orca-ade-bin",
     "Popularity": 2.427328,
     "URL": "https://onorca.dev/",
-    "Version": "1.4.327-1"
+    "Version": "1.4.329-1"
    }
   ],
   "popular": [
@@ -754,9 +754,9 @@
     "LastModified": 1798461808,
     "Maintainer": "CxByte",
     "Name": "ladybird-bin",
-    "NumVotes": 22,
+    "NumVotes": 23,
     "PackageBase": "ladybird-bin",
-    "Popularity": 12.98357,
+    "Popularity": 13.004599,
     "URL": "https://ladybird.org",
     "Version": "2026.52.1-1"
    },
@@ -835,14 +835,26 @@
    {
     "Description": "Google's agentic development platform (CLI companion)",
     "FirstSubmitted": 1779224548,
-    "LastModified": 1798573897,
+    "LastModified": 1798654186,
     "Maintainer": "viridivn",
     "Name": "antigravity-cli",
     "NumVotes": 42,
     "PackageBase": "antigravity-cli",
     "Popularity": 7.493148,
     "URL": "https://antigravity.google/product/antigravity-cli",
-    "Version": "1.6.5_6320729260687360-1"
+    "Version": "1.6.6_5246849309868032-1"
+   },
+   {
+    "Description": "Official package for Zen, a privacy-focused, feature packed Firefox-based web browser",
+    "FirstSubmitted": 1722341490,
+    "LastModified": 1798520639,
+    "Maintainer": "Larvey",
+    "Name": "zen-browser-bin",
+    "NumVotes": 349,
+    "PackageBase": "zen-browser-bin",
+    "Popularity": 7.466184,
+    "URL": "https://github.com/zen-browser/desktop",
+    "Version": "1.28b-2"
    },
    {
     "Description": "Official Claude AI desktop app from Anthropic — Chat, Cowork, and Claude Code",
@@ -893,18 +905,6 @@
     "Version": "1:2026.52.1-1"
    },
    {
-    "Description": "Official package for Zen, a privacy-focused, feature packed Firefox-based web browser",
-    "FirstSubmitted": 1722341490,
-    "LastModified": 1798520639,
-    "Maintainer": "Larvey",
-    "Name": "zen-browser-bin",
-    "NumVotes": 348,
-    "PackageBase": "zen-browser-bin",
-    "Popularity": 6.785447,
-    "URL": "https://github.com/zen-browser/desktop",
-    "Version": "1.28b-2"
-   },
-   {
     "Description": "The popular web browser by Google (Stable Channel)",
     "FirstSubmitted": 1274819156,
     "LastModified": 1797545739,
@@ -953,18 +953,6 @@
     "Version": "0.23.2-2"
    },
    {
-    "Description": "Local UI to run and train LLMs and diffusion models",
-    "FirstSubmitted": 1787043772,
-    "LastModified": 1798547468,
-    "Maintainer": "SelfRef",
-    "Name": "unsloth-bin",
-    "NumVotes": 10,
-    "PackageBase": "unsloth-bin",
-    "Popularity": 6.051771,
-    "URL": "https://github.com/unslothai/unsloth",
-    "Version": "0.1.943.beta-1"
-   },
-   {
     "Description": "Platform-Tools for Google Android SDK (adb and fastboot)",
     "FirstSubmitted": 1296342502,
     "LastModified": 1798206292,
@@ -979,14 +967,14 @@
    {
     "Description": "Strata Terminal: run big AI models locally with an OpenAI/Anthropic-compatible API (prebuilt)",
     "FirstSubmitted": 1792903278,
-    "LastModified": 1798616115,
+    "LastModified": 1798703099,
     "Maintainer": "duanluan",
     "Name": "strata-terminal-bin",
     "NumVotes": 8,
     "PackageBase": "strata-terminal-bin",
     "Popularity": 5.648192,
     "URL": "https://github.com/Niko1221/Strata",
-    "Version": "0.1.98-1"
+    "Version": "0.1.99-1"
    },
    {
     "Description": "Google Antigravity 2.0 multi-agent orchestration platform",
@@ -1013,6 +1001,18 @@
     "Version": "1:1.101.68-1"
    },
    {
+    "Description": "Feature rich, native desktop, YouTube Music client. Tauri + Rust + SvelteKit, ad-free playback through libmpv, Last.fm scrobbling and Discord Rich Presence, no Electron.",
+    "FirstSubmitted": 1787327548,
+    "LastModified": 1798379658,
+    "Maintainer": "xiryuu",
+    "Name": "limusic-bin",
+    "NumVotes": 10,
+    "PackageBase": "limusic-bin",
+    "Popularity": 5.416557,
+    "URL": "https://github.com/SimoHypers/limusic",
+    "Version": "2.0.1-1"
+   },
+   {
     "Description": "Core TTF Fonts from Microsoft",
     "FirstSubmitted": 1291202229,
     "LastModified": 1590420923,
@@ -1025,16 +1025,16 @@
     "Version": "2.0-12"
    },
    {
-    "Description": "Video Conferencing and Web Conferencing Service",
-    "FirstSubmitted": 1439644694,
-    "LastModified": 1797998723,
-    "Maintainer": "edh",
-    "Name": "zoom",
-    "NumVotes": 751,
-    "PackageBase": "zoom",
-    "Popularity": 5.190026,
-    "URL": "https://zoom.us/",
-    "Version": "7.3.0-1"
+    "Description": "Local UI to run and train LLMs and diffusion models",
+    "FirstSubmitted": 1787043772,
+    "LastModified": 1798715686,
+    "Maintainer": "SelfRef",
+    "Name": "unsloth-bin",
+    "NumVotes": 10,
+    "PackageBase": "unsloth-bin",
+    "Popularity": 5.248724,
+    "URL": "https://github.com/unslothai/unsloth",
+    "Version": "0.1.944.beta-1"
    },
    {
     "Description": "ChatGPT desktop application for Linux (repackaged from the official binary)",
@@ -1061,16 +1061,16 @@
     "Version": "2.24.33-5"
    },
    {
-    "Description": "Yet another remote desktop software, written in Rust. Works out of the box, no configuration required.",
-    "FirstSubmitted": 1624771014,
-    "LastModified": 1797174393,
-    "Maintainer": "kuhtoxo",
-    "Name": "rustdesk-bin",
-    "NumVotes": 179,
-    "PackageBase": "rustdesk-bin",
-    "Popularity": 5.035565,
-    "URL": "https://github.com/rustdesk/rustdesk",
-    "Version": "1.5.5-2"
+    "Description": "Supervise multiple coding agents in one terminal",
+    "FirstSubmitted": 1776749641,
+    "LastModified": 1791997262,
+    "Maintainer": "czyt",
+    "Name": "herdr-bin",
+    "NumVotes": 22,
+    "PackageBase": "herdr-bin",
+    "Popularity": 4.872106,
+    "URL": "https://github.com/herdrdev/herdr",
+    "Version": "0.9.5-1"
    },
    {
     "Description": "Binary releases of VS Code without MS branding/telemetry/licensing.",
@@ -1109,18 +1109,6 @@
     "Version": "2.22.4-1"
    },
    {
-    "Description": "Feature rich, native desktop, YouTube Music client. Tauri + Rust + SvelteKit, ad-free playback through libmpv, Last.fm scrobbling and Discord Rich Presence, no Electron.",
-    "FirstSubmitted": 1787327548,
-    "LastModified": 1798379658,
-    "Maintainer": "xiryuu",
-    "Name": "limusic-bin",
-    "NumVotes": 9,
-    "PackageBase": "limusic-bin",
-    "Popularity": 4.781254,
-    "URL": "https://github.com/SimoHypers/limusic",
-    "Version": "2.0.1-1"
-   },
-   {
     "Description": "AI coding agent for the terminal — minimal, extensible and optimized for tool use",
     "FirstSubmitted": 1776247465,
     "LastModified": 1798225598,
@@ -1131,18 +1119,6 @@
     "Popularity": 4.753632,
     "URL": "https://github.com/earendil-works/pi",
     "Version": "1.12.0-1"
-   },
-   {
-    "Description": "A Wayland compositor designed for daily use, with scrolling, dwindle, and master layouts, per-output workspaces, window rules, blur, shadows, and fluid animations",
-    "FirstSubmitted": 1787338636,
-    "LastModified": 1798152463,
-    "Maintainer": "noctalia-dev",
-    "Name": "umbriel-git",
-    "NumVotes": 15,
-    "PackageBase": "umbriel-git",
-    "Popularity": 4.698771,
-    "URL": "https://github.com/noctalia-dev/umbriel",
-    "Version": "1:0.1.0.r1225.2339fc3-5"
    },
    {
     "Description": "Official Epic Games Store launcher (Preview)",
@@ -1169,16 +1145,16 @@
     "Version": "0.23.0-1"
    },
    {
-    "Description": "A new bootable USB solution",
-    "FirstSubmitted": 1589868885,
-    "LastModified": 1796856862,
-    "Maintainer": "DuckSoft",
-    "Name": "ventoy-bin",
-    "NumVotes": 467,
-    "PackageBase": "ventoy-bin",
-    "Popularity": 4.50702,
-    "URL": "http://www.ventoy.net",
-    "Version": "1.1.19-2"
+    "Description": "Video Conferencing and Web Conferencing Service",
+    "FirstSubmitted": 1439644694,
+    "LastModified": 1797998723,
+    "Maintainer": "edh",
+    "Name": "zoom",
+    "NumVotes": 751,
+    "PackageBase": "zoom",
+    "Popularity": 4.504805,
+    "URL": "https://zoom.us/",
+    "Version": "7.3.0-1"
    },
    {
     "Description": "EN-US // Betterbird is a fine-tuned version of Mozilla Thunderbird, Thunderbird on steroids, if you will.",
@@ -1205,6 +1181,18 @@
     "Version": "1:GE_Proton11_20-1"
    },
    {
+    "Description": "Native desktop workspace for terminals and coding agents that keep running",
+    "FirstSubmitted": 1793304041,
+    "LastModified": 1798182121,
+    "Maintainer": "Qingxu",
+    "Name": "herdr-app-bin",
+    "NumVotes": 10,
+    "PackageBase": "herdr-app-bin",
+    "Popularity": 4.445769,
+    "URL": "https://herdr.dev",
+    "Version": "0.1.21-2"
+   },
+   {
     "Description": "Run Minecraft Bedrock for Windows on Linux with native Microsoft identity and multiplayer",
     "FirstSubmitted": 1784313567,
     "LastModified": 1798556145,
@@ -1215,6 +1203,18 @@
     "Popularity": 4.437594,
     "URL": "https://github.com/Wyze3306/BedrockOnLinux",
     "Version": "3.0.5-1"
+   },
+   {
+    "Description": "Yet another remote desktop software, written in Rust. Works out of the box, no configuration required.",
+    "FirstSubmitted": 1624771014,
+    "LastModified": 1797174393,
+    "Maintainer": "kuhtoxo",
+    "Name": "rustdesk-bin",
+    "NumVotes": 178,
+    "PackageBase": "rustdesk-bin",
+    "Popularity": 4.367364,
+    "URL": "https://github.com/rustdesk/rustdesk",
+    "Version": "1.5.5-2"
    },
    {
     "Description": "The official Android IDE (Stable branch)",
@@ -1229,18 +1229,6 @@
     "Version": "2026.2.3.7-1"
    },
    {
-    "Description": "Supervise multiple coding agents in one terminal",
-    "FirstSubmitted": 1776749641,
-    "LastModified": 1791997262,
-    "Maintainer": "czyt",
-    "Name": "herdr-bin",
-    "NumVotes": 21,
-    "PackageBase": "herdr-bin",
-    "Popularity": 4.333699,
-    "URL": "https://github.com/herdrdev/herdr",
-    "Version": "0.9.5-1"
-   },
-   {
     "Description": "vibe coded clean-room reimplementation of Adobe Photoshop",
     "FirstSubmitted": 1791290126,
     "LastModified": 1798533849,
@@ -1253,28 +1241,28 @@
     "Version": "0.25.0-1"
    },
    {
+    "Description": "A Wayland compositor designed for daily use, with scrolling, dwindle, and master layouts, per-output workspaces, window rules, blur, shadows, and fluid animations",
+    "FirstSubmitted": 1787338636,
+    "LastModified": 1798152463,
+    "Maintainer": "noctalia-dev",
+    "Name": "umbriel-git",
+    "NumVotes": 15,
+    "PackageBase": "umbriel-git",
+    "Popularity": 4.075482,
+    "URL": "https://github.com/noctalia-dev/umbriel",
+    "Version": "1:0.1.0.r1225.2339fc3-5"
+   },
+   {
     "Description": "A fast, native Microsoft Teams chat client written in Rust with GPUI (pre-built binary)",
     "FirstSubmitted": 1796380338,
-    "LastModified": 1798372228,
+    "LastModified": 1798645501,
     "Maintainer": "nagar",
     "Name": "rusty-teams-bin",
     "NumVotes": 5,
     "PackageBase": "rusty-teams-bin",
     "Popularity": 4.028819,
     "URL": "https://github.com/danieldaeschle/rusty-teams",
-    "Version": "0.12.0-2"
-   },
-   {
-    "Description": "Open-source parametric 3D CAD (binary release)",
-    "FirstSubmitted": 1792189567,
-    "LastModified": 1798549443,
-    "Maintainer": "FrogSnot",
-    "Name": "solidcraft-bin",
-    "NumVotes": 7,
-    "PackageBase": "solidcraft-bin",
-    "Popularity": 4.022407,
-    "URL": "https://github.com/tangency-labs/solidcraft",
-    "Version": "0.77.0-1"
+    "Version": "0.13.0-1"
    },
    {
     "Description": "An open source desktop YouTube player built with privacy in mind.",
@@ -1301,16 +1289,16 @@
     "Version": "9.3.10-1"
    },
    {
-    "Description": "Native desktop workspace for terminals and coding agents that keep running",
-    "FirstSubmitted": 1793304041,
-    "LastModified": 1798182121,
-    "Maintainer": "Qingxu",
-    "Name": "herdr-app-bin",
-    "NumVotes": 9,
-    "PackageBase": "herdr-app-bin",
-    "Popularity": 3.795452,
-    "URL": "https://herdr.dev",
-    "Version": "0.1.21-2"
+    "Description": "A new bootable USB solution",
+    "FirstSubmitted": 1589868885,
+    "LastModified": 1796856862,
+    "Maintainer": "DuckSoft",
+    "Name": "ventoy-bin",
+    "NumVotes": 467,
+    "PackageBase": "ventoy-bin",
+    "Popularity": 3.909021,
+    "URL": "http://www.ventoy.net",
+    "Version": "1.1.19-2"
    },
    {
     "Description": "DVD and Blu-ray to MKV converter",
@@ -1335,18 +1323,6 @@
     "Popularity": 3.648546,
     "URL": "https://github.com/arduino/arduino-ide",
     "Version": "2.3.11-2"
-   },
-   {
-    "Description": "Security scanner for Arch Linux AUR packages - detect malicious PKGBUILDs before installation",
-    "FirstSubmitted": 1764756826,
-    "LastModified": 1795060544,
-    "Maintainer": "KiefStudio",
-    "Name": "aur-scanner",
-    "NumVotes": 22,
-    "PackageBase": "aur-scanner",
-    "Popularity": 3.632709,
-    "URL": "https://github.com/KiefStudioMA/ks-aur-scanner",
-    "Version": "3.0.0-2"
    },
    {
     "Description": "Qt-based directory statistics (KDirStat/K4DirStat without any KDE - from the original KDirStat author)",
@@ -1409,6 +1385,30 @@
     "Version": "0.22.0-1"
    },
    {
+    "Description": "Open-source parametric 3D CAD (binary release)",
+    "FirstSubmitted": 1792189567,
+    "LastModified": 1798646663,
+    "Maintainer": "FrogSnot",
+    "Name": "solidcraft-bin",
+    "NumVotes": 7,
+    "PackageBase": "solidcraft-bin",
+    "Popularity": 3.488707,
+    "URL": "https://github.com/tangency-labs/solidcraft",
+    "Version": "0.78.0-1"
+   },
+   {
+    "Description": "A native, local-first alternative to Logitech Options+",
+    "FirstSubmitted": 1781538658,
+    "LastModified": 1798637065,
+    "Maintainer": "njkevlani",
+    "Name": "openlogi-bin",
+    "NumVotes": 13,
+    "PackageBase": "openlogi-bin",
+    "Popularity": 3.453219,
+    "URL": "https://github.com/AprilNEA/OpenLogi",
+    "Version": "v0.9.1-1"
+   },
+   {
     "Description": "Prism Launcher fork with integrated support for Ely.by accounts (formerly ElyPrismLauncher, binary version)",
     "FirstSubmitted": 1797683646,
     "LastModified": 1797683646,
@@ -1447,321 +1447,657 @@
   ],
   "recently_updated": [
    {
-    "Description": "Unofficial Microsoft Teams for Linux client (binary version)",
-    "FirstSubmitted": 1688210105,
-    "LastModified": 1798635175,
-    "Maintainer": "AlphaJack",
-    "Name": "teams-for-linux-bin",
-    "NumVotes": 32,
-    "PackageBase": "teams-for-linux-bin",
-    "Popularity": 0.211006,
-    "URL": "https://github.com/IsmaelMartinez/teams-for-linux",
-    "Version": "2.37.0-1"
-   },
-   {
-    "Description": "A proprietary music streaming service",
-    "FirstSubmitted": 1544597690,
-    "LastModified": 1798634497,
-    "Maintainer": "sibrenvasse",
-    "Name": "deezer",
-    "NumVotes": 61,
-    "PackageBase": "deezer",
-    "Popularity": 0.00123,
-    "URL": "https://www.deezer.com/",
-    "Version": "8.0.10-3"
+    "Description": "The Emilia Pinball Project unofficial version with 2 new tables",
+    "FirstSubmitted": 1448727200,
+    "LastModified": 1798721989,
+    "Maintainer": "dynaMIX",
+    "Name": "pinball-unofficial",
+    "NumVotes": 6,
+    "PackageBase": "pinball-unofficial",
+    "Popularity": 0.0,
+    "URL": "https://github.com/sergiomb2/pinball",
+    "Version": "0.3.4-2"
    },
    {
     "Description": "Fast, Private & Safe Web Browser from Mozilla — Nightly Build (en-US)",
     "FirstSubmitted": 1658940149,
-    "LastModified": 1798634234,
+    "LastModified": 1798721734,
     "Maintainer": "VitalyR",
     "Name": "firefox-nightly-bin",
     "NumVotes": 18,
     "PackageBase": "firefox-nightly-bin",
     "Popularity": 0.114751,
     "URL": "https://www.mozilla.org/en-US/firefox/nightly",
-    "Version": "164.0a1.20261230.094627-1"
+    "Version": "164.0a1.20261231.094419-1"
    },
    {
-    "Description": "Multimedia graph framework (32-bit) - bad",
-    "FirstSubmitted": 1673113668,
-    "LastModified": 1798634098,
-    "Maintainer": "gverm",
-    "Name": "lib32-gst-plugins-bad-libs",
-    "NumVotes": 52,
-    "PackageBase": "lib32-gst-bad-ugly",
-    "Popularity": 0.497541,
-    "URL": "https://gstreamer.freedesktop.org/",
-    "Version": "1.28.10-1"
-   },
-   {
-    "Description": "Multimedia graph framework (32-bit) - bad plugins",
-    "FirstSubmitted": 1673113668,
-    "LastModified": 1798634098,
-    "Maintainer": "gverm",
-    "Name": "lib32-gst-plugins-bad",
-    "NumVotes": 52,
-    "PackageBase": "lib32-gst-bad-ugly",
-    "Popularity": 0.497541,
-    "URL": "https://gstreamer.freedesktop.org/",
-    "Version": "1.28.10-1"
-   },
-   {
-    "Description": "Multimedia graph framework (32-bit) - ugly plugins",
-    "FirstSubmitted": 1673113668,
-    "LastModified": 1798634098,
-    "Maintainer": "gverm",
-    "Name": "lib32-gst-plugins-ugly",
-    "NumVotes": 52,
-    "PackageBase": "lib32-gst-bad-ugly",
-    "Popularity": 0.497541,
-    "URL": "https://gstreamer.freedesktop.org/",
-    "Version": "1.28.10-1"
-   },
-   {
-    "Description": "Multimedia graph framework (32-bit) - libav plugin",
-    "FirstSubmitted": 1673113668,
-    "LastModified": 1798634098,
-    "Maintainer": "gverm",
-    "Name": "lib32-gst-libav",
-    "NumVotes": 52,
-    "PackageBase": "lib32-gst-bad-ugly",
-    "Popularity": 0.497541,
-    "URL": "https://gstreamer.freedesktop.org/",
-    "Version": "1.28.10-1"
-   },
-   {
-    "Description": "Scaling, colorspace conversion, and dithering library",
-    "FirstSubmitted": 1679371997,
-    "LastModified": 1798634083,
-    "Maintainer": "gverm",
-    "Name": "lib32-zimg",
-    "NumVotes": 5,
-    "PackageBase": "lib32-zimg",
-    "Popularity": 1.010215,
-    "URL": "https://github.com/sekrit-twc/zimg",
-    "Version": "3.0.6-1"
-   },
-   {
-    "Description": "Open Source H264/AVC video encoder (32 bit)",
-    "FirstSubmitted": 1593359263,
-    "LastModified": 1798634052,
-    "Maintainer": "gverm",
-    "Name": "lib32-x264",
-    "NumVotes": 10,
-    "PackageBase": "lib32-x264",
-    "Popularity": 1.010289,
-    "URL": "https://www.videolan.org/developers/x264.html",
-    "Version": "3:0.165.r3222.b35605a-1"
-   },
-   {
-    "Description": "A toolkit for RTMP streams (32-bit)",
-    "FirstSubmitted": 1327544095,
-    "LastModified": 1798634035,
-    "Maintainer": "gverm",
-    "Name": "lib32-rtmpdump",
-    "NumVotes": 44,
-    "PackageBase": "lib32-rtmpdump",
-    "Popularity": 0.113351,
-    "URL": "https://rtmpdump.mplayerhq.hu/",
-    "Version": "1:2.6-2"
-   },
-   {
-    "Description": "An open source JPEG 2000 codec, version 2.5.4",
-    "FirstSubmitted": 1461628113,
-    "LastModified": 1798634019,
-    "Maintainer": "gverm",
-    "Name": "lib32-openjpeg2",
-    "NumVotes": 22,
-    "PackageBase": "lib32-openjpeg2",
-    "Popularity": 1.563353,
-    "URL": "http://www.openjpeg.org",
-    "Version": "2.5.4-1"
-   },
-   {
-    "Description": "Plugin standard for audio systems (32-bit)",
-    "FirstSubmitted": 1503609839,
-    "LastModified": 1798633986,
-    "Maintainer": "gverm",
-    "Name": "lib32-lv2",
-    "NumVotes": 8,
-    "PackageBase": "lib32-lv2",
-    "Popularity": 0.110056,
-    "URL": "https://lv2plug.in/",
-    "Version": "1.18.10-4"
-   },
-   {
-    "Description": "MP4 muxer and other tools",
-    "FirstSubmitted": 1597371958,
-    "LastModified": 1798633955,
-    "Maintainer": "gverm",
-    "Name": "lib32-l-smash",
-    "NumVotes": 9,
-    "PackageBase": "lib32-l-smash",
-    "Popularity": 1.010289,
-    "URL": "https://github.com/l-smash/l-smash",
-    "Version": "2.14.5-1"
-   },
-   {
-    "Description": "Note taking, reading and translating with offline Speech to Text, Text to Speech and Machine Translation",
-    "FirstSubmitted": 1699899615,
-    "LastModified": 1798633944,
-    "Maintainer": "LFdev",
-    "Name": "dsnote",
-    "NumVotes": 13,
-    "PackageBase": "dsnote",
-    "Popularity": 0.109544,
-    "URL": "https://github.com/mkiol/dsnote",
-    "Version": "4.9.1-1"
-   },
-   {
-    "Description": "Perceptual video quality assessment algorithm based on multi-method fusion (32-bit)",
-    "FirstSubmitted": 1589288433,
-    "LastModified": 1798633923,
-    "Maintainer": "gverm",
-    "Name": "lib32-vmaf",
-    "NumVotes": 9,
-    "PackageBase": "lib32-vmaf",
-    "Popularity": 1.010289,
-    "URL": "https://github.com/Netflix/vmaf/",
-    "Version": "3.2.1-1"
-   },
-   {
-    "Description": "Perceptual video quality assessment algorithm based on multi-method fusion - library (32-bit)",
-    "FirstSubmitted": 1589288433,
-    "LastModified": 1798633923,
-    "Maintainer": "gverm",
-    "Name": "lib32-libvmaf",
-    "NumVotes": 9,
-    "PackageBase": "lib32-vmaf",
-    "Popularity": 1.010289,
-    "URL": "https://github.com/Netflix/vmaf/",
-    "Version": "3.2.1-1"
-   },
-   {
-    "Description": "Collection of tools, libraries and tests for shader compilation (32-bit)",
-    "FirstSubmitted": 1565886365,
-    "LastModified": 1798633908,
-    "Maintainer": "gverm",
-    "Name": "lib32-shaderc",
-    "NumVotes": 9,
-    "PackageBase": "lib32-shaderc",
-    "Popularity": 1.010215,
-    "URL": "https://github.com/google/shaderc",
-    "Version": "2026.5-1"
-   },
-   {
-    "Description": "AV1 cross-platform decoder focused on speed and correctness (32-bit)",
-    "FirstSubmitted": 1565888006,
-    "LastModified": 1798633893,
-    "Maintainer": "gverm",
-    "Name": "lib32-dav1d",
-    "NumVotes": 9,
-    "PackageBase": "lib32-dav1d",
-    "Popularity": 0.011209,
-    "URL": "https://code.videolan.org/videolan/dav1d",
-    "Version": "1.6.0-1"
-   },
-   {
-    "Description": "Latest Interactive Unigine Benchmark",
-    "FirstSubmitted": 1360889043,
-    "LastModified": 1798632774,
-    "Maintainer": "fordprefect",
-    "Name": "unigine-valley",
-    "NumVotes": 52,
-    "PackageBase": "unigine-valley",
-    "Popularity": 0.033202,
-    "URL": "http://www.unigine.com",
-    "Version": "1.0-2"
-   },
-   {
-    "Description": "The command line interface for Vercel",
-    "FirstSubmitted": 1590361323,
-    "LastModified": 1798632279,
-    "Maintainer": "asermax",
-    "Name": "vercel",
-    "NumVotes": 5,
-    "PackageBase": "vercel",
-    "Popularity": 0.000207,
-    "URL": "https://github.com/vercel/vercel",
-    "Version": "69.11.1-1"
-   },
-   {
-    "Description": "A bittorrent client powered by C++, Qt and libtorrent (Enhanced Edition)",
-    "FirstSubmitted": 1613788056,
-    "LastModified": 1798632050,
-    "Maintainer": "leo980",
-    "Name": "qbittorrent-enhanced",
-    "NumVotes": 23,
-    "PackageBase": "qbittorrent-enhanced",
-    "Popularity": 1.100882,
-    "URL": "https://github.com/c0re100/qBittorrent-Enhanced-Edition",
-    "Version": "5.3.2.10-1"
+    "Description": "Qt-based Discord and Slack client. Modified to run on system libraries for Wayland support.",
+    "FirstSubmitted": 1595267738,
+    "LastModified": 1798719205,
+    "Maintainer": "txtsd",
+    "Name": "ripcord-arch-libs",
+    "NumVotes": 11,
+    "PackageBase": "ripcord-arch-libs",
+    "Popularity": 0.0007,
+    "URL": "https://cancel.fm/ripcord/",
+    "Version": "0.4.29-7"
    },
    {
     "Description": "Nextcloud desktop client (official daily AppImage build)",
     "FirstSubmitted": 1530394912,
-    "LastModified": 1798631268,
+    "LastModified": 1798719146,
     "Maintainer": "AkechiShiro",
     "Name": "nextcloud-client-appimage-daily",
     "NumVotes": 7,
     "PackageBase": "nextcloud-client-appimage-daily",
     "Popularity": 0.021342,
     "URL": "https://download.nextcloud.com/desktop/daily/linux",
-    "Version": "1:20261230-1"
+    "Version": "1:20261231-1"
    },
    {
-    "Description": "Git-powered terminal-based todo/note manager with a markdown note page per task",
-    "FirstSubmitted": 1590453344,
-    "LastModified": 1798630209,
-    "Maintainer": "kseistrup",
-    "Name": "dstask",
+    "Description": "A file verification and repair tool",
+    "FirstSubmitted": 1327081401,
+    "LastModified": 1798718901,
+    "Maintainer": "BlackIkeEagle",
+    "Name": "par2cmdline-git",
+    "NumVotes": 5,
+    "PackageBase": "par2cmdline-git",
+    "Popularity": 0.0,
+    "URL": "https://github.com/BlackIkeEagle/par2cmdline",
+    "Version": "20261231.66fd5c5-1"
+   },
+   {
+    "Description": "Qt-based Discord and Slack client",
+    "FirstSubmitted": 1523540210,
+    "LastModified": 1798718539,
+    "Maintainer": "Aanok",
+    "Name": "ripcord",
+    "NumVotes": 44,
+    "PackageBase": "ripcord",
+    "Popularity": 1.5e-05,
+    "URL": "https://cancel.fm/ripcord/",
+    "Version": "0.4.29-2"
+   },
+   {
+    "Description": "Python language bindings for Selenium WebDriver",
+    "FirstSubmitted": 1642948891,
+    "LastModified": 1798718064,
+    "Maintainer": "txtsd",
+    "Name": "python-selenium",
+    "NumVotes": 39,
+    "PackageBase": "python-selenium",
+    "Popularity": 0.25049,
+    "URL": "https://github.com/SeleniumHQ/selenium",
+    "Version": "4.55.0-2"
+   },
+   {
+    "Description": "A plasma-like passphrase dialog for ssh",
+    "FirstSubmitted": 1648836443,
+    "LastModified": 1798717240,
+    "Maintainer": "txtsd",
+    "Name": "openssh-askpass",
     "NumVotes": 6,
-    "PackageBase": "dstask",
-    "Popularity": 1.000167,
-    "URL": "https://github.com/naggie/dstask",
-    "Version": "1.4.0-1"
+    "PackageBase": "openssh-askpass",
+    "Popularity": 0.000327,
+    "URL": "http://hugo.pereira.free.fr/software/index.php?page=package&package_list=software_list_qt4&package=openssh-askpass&full=0",
+    "Version": "2.1.0-7"
    },
    {
-    "Description": "Forkgram is the fork of the official Telegram Desktop application - Static binary",
-    "FirstSubmitted": 1633647151,
-    "LastModified": 1798628836,
-    "Maintainer": "figue",
-    "Name": "forkgram-bin",
+    "Description": "Next-gen IDE for parallel agentic development",
+    "FirstSubmitted": 1795310553,
+    "LastModified": 1798716928,
+    "Maintainer": "renanbs",
+    "Name": "orca-ade-bin",
     "NumVotes": 6,
-    "PackageBase": "forkgram-bin",
-    "Popularity": 0.013769,
-    "URL": "https://github.com/Forkgram/tdesktop",
-    "Version": "7.6.0-1"
+    "PackageBase": "orca-ade-bin",
+    "Popularity": 2.427328,
+    "URL": "https://onorca.dev/",
+    "Version": "1.4.329-1"
    },
    {
-    "Description": "Application server and libraries of SOGo, the groupware server",
-    "FirstSubmitted": 1462410331,
-    "LastModified": 1798628824,
-    "Maintainer": "deons",
-    "Name": "sope",
+    "Description": "Lightweight but intensive GPU stress test and benchmarking tool for OpenGL and Vulkan",
+    "FirstSubmitted": 1705566472,
+    "LastModified": 1798716869,
+    "Maintainer": "alou-S",
+    "Name": "furmark",
+    "NumVotes": 18,
+    "PackageBase": "furmark",
+    "Popularity": 1.219982,
+    "URL": "https://www.geeks3d.com/furmark/v2/",
+    "Version": "2.12.0-1"
+   },
+   {
+    "Description": "A commercial, multi-protocol and cross-platform IM client",
+    "FirstSubmitted": 1381306373,
+    "LastModified": 1798716769,
+    "Maintainer": "mwawrzyniak",
+    "Name": "trillian",
+    "NumVotes": 16,
+    "PackageBase": "trillian",
+    "Popularity": 0.0,
+    "URL": "https://trillian.im",
+    "Version": "6.3.0.2-2"
+   },
+   {
+    "Description": "Image editor, like PaintBrush or Paint.Net, written in Lazarus (Free Pascal). Binary release (Qt5)",
+    "FirstSubmitted": 1548117784,
+    "LastModified": 1798716748,
+    "Maintainer": "D3SOX",
+    "Name": "lazpaint-bin",
+    "NumVotes": 9,
+    "PackageBase": "lazpaint-bin",
+    "Popularity": 0.006847,
+    "URL": "https://lazpaint.github.io/",
+    "Version": "7.4-1"
+   },
+   {
+    "Description": "Open-source modding framework for creating and managing Steam Client themes and plugins",
+    "FirstSubmitted": 1778182689,
+    "LastModified": 1798715866,
+    "Maintainer": "TheElevatedOne",
+    "Name": "millennium-bin",
+    "NumVotes": 7,
+    "PackageBase": "millennium-bin",
+    "Popularity": 0.357658,
+    "URL": "https://github.com/SteamClientHomebrew/Millennium",
+    "Version": "3.11.0_beta.1-1"
+   },
+   {
+    "Description": "Local UI to run and train LLMs and diffusion models",
+    "FirstSubmitted": 1787043772,
+    "LastModified": 1798715686,
+    "Maintainer": "SelfRef",
+    "Name": "unsloth-bin",
     "NumVotes": 10,
-    "PackageBase": "sope",
-    "Popularity": 0.00446,
-    "URL": "https://github.com/Alinto/sope",
-    "Version": "5.12.15-1"
+    "PackageBase": "unsloth-bin",
+    "Popularity": 5.248724,
+    "URL": "https://github.com/unslothai/unsloth",
+    "Version": "0.1.944.beta-1"
    },
    {
-    "Description": "Groupware server with a web interface for mail, calendars and contacts, CalDAV, CardDAV and ActiveSync",
-    "FirstSubmitted": 1462410340,
-    "LastModified": 1798628807,
-    "Maintainer": "deons",
-    "Name": "sogo",
+    "Description": "Local UI to run and train LLMs and diffusion models",
+    "FirstSubmitted": 1777971750,
+    "LastModified": 1798715681,
+    "Maintainer": "SelfRef",
+    "Name": "unsloth",
+    "NumVotes": 5,
+    "PackageBase": "unsloth",
+    "Popularity": 0.969718,
+    "URL": "https://github.com/unslothai/unsloth",
+    "Version": "0.1.944.beta-1"
+   },
+   {
+    "Description": "An enhanced version of the PXE server",
+    "FirstSubmitted": 1702972335,
+    "LastModified": 1798715615,
+    "Maintainer": "evine",
+    "Name": "iventoy-bin",
+    "NumVotes": 6,
+    "PackageBase": "iventoy-bin",
+    "Popularity": 0.0014,
+    "URL": "https://www.iventoy.com",
+    "Version": "1.0.54-1"
+   },
+   {
+    "Description": "mail retriever with support for POP3, IMAP4, SDPS; fork of getmail 5.14 modified to support python3",
+    "FirstSubmitted": 1595006442,
+    "LastModified": 1798715262,
+    "Maintainer": "ido",
+    "Name": "getmail6",
     "NumVotes": 13,
-    "PackageBase": "sogo",
-    "Popularity": 0.00446,
-    "URL": "https://github.com/Alinto/sogo",
-    "Version": "5.12.15-1"
+    "PackageBase": "getmail6",
+    "Popularity": 0.0,
+    "URL": "http://getmail6.org/",
+    "Version": "6.22.00-1"
+   },
+   {
+    "Description": "A media request tool that automatically syncs with your media servers",
+    "FirstSubmitted": 1731525706,
+    "LastModified": 1798714595,
+    "Maintainer": "txtsd",
+    "Name": "ombi-develop-bin",
+    "NumVotes": 5,
+    "PackageBase": "ombi-develop-bin",
+    "Popularity": 0.0,
+    "URL": "https://ombi.io",
+    "Version": "4.60.20-2"
+   },
+   {
+    "Description": "A media request tool that automatically syncs with your media servers",
+    "FirstSubmitted": 1731419856,
+    "LastModified": 1798714544,
+    "Maintainer": "txtsd",
+    "Name": "ombi-bin",
+    "NumVotes": 12,
+    "PackageBase": "ombi-bin",
+    "Popularity": 0.0,
+    "URL": "https://ombi.io",
+    "Version": "4.53.10-2"
+   },
+   {
+    "Description": "Fast and full-featured SSL scanner.",
+    "FirstSubmitted": 1352481837,
+    "LastModified": 1798714087,
+    "Maintainer": "goll",
+    "Name": "sslyze",
+    "NumVotes": 27,
+    "PackageBase": "sslyze",
+    "Popularity": 0.566031,
+    "URL": "https://github.com/nabla-c0d3/sslyze",
+    "Version": "7.1.0-1"
+   },
+   {
+    "Description": "Desktop Grist, packaged with Electron. Grist is a modern relational spreadsheet. It combines the flexibility of a spreadsheet with the robustness of a database.",
+    "FirstSubmitted": 1719391263,
+    "LastModified": 1798713853,
+    "Maintainer": "mpsijm",
+    "Name": "grist-desktop-bin",
+    "NumVotes": 6,
+    "PackageBase": "grist-desktop-bin",
+    "Popularity": 1.3e-05,
+    "URL": "https://github.com/gristlabs/grist-desktop",
+    "Version": "0.3.19-1"
+   },
+   {
+    "Description": "The future of osu! and the beginning of an open era! Commonly known by the codename osu!lazer. Pew pew.",
+    "FirstSubmitted": 1605206696,
+    "LastModified": 1798713317,
+    "Maintainer": "DavidHusicka",
+    "Name": "osu-lazer-bin",
+    "NumVotes": 127,
+    "PackageBase": "osu-lazer-bin",
+    "Popularity": 1.468575,
+    "URL": "https://osu.ppy.sh",
+    "Version": "2026.1231.0-1"
+   },
+   {
+    "Description": "Tachyon pre-release channel of the future of osu! and the beginning of an open era! Commonly known by the codename osu!lazer. Pew pew.",
+    "FirstSubmitted": 1749393587,
+    "LastModified": 1798713317,
+    "Maintainer": "Antti",
+    "Name": "osu-lazer-tachyon-bin",
+    "NumVotes": 10,
+    "PackageBase": "osu-lazer-tachyon-bin",
+    "Popularity": 0.066227,
+    "URL": "https://osu.ppy.sh",
+    "Version": "2026.1231.0-1"
+   },
+   {
+    "Description": "Nightly desktop control surface for local coding agents",
+    "FirstSubmitted": 1776470037,
+    "LastModified": 1798712523,
+    "Maintainer": "maria_rcks",
+    "Name": "t3code-nightly-bin",
+    "NumVotes": 9,
+    "PackageBase": "t3code-nightly-bin",
+    "Popularity": 2.555668,
+    "URL": "https://github.com/pingdotgg/t3code",
+    "Version": "0.1.19_nightly.20261231.7071-1"
+   },
+   {
+    "Description": "Music collection manager for newsgroup and torrent users.",
+    "FirstSubmitted": 1729003096,
+    "LastModified": 1798712273,
+    "Maintainer": "txtsd",
+    "Name": "lidarr-bin",
+    "NumVotes": 17,
+    "PackageBase": "lidarr-bin",
+    "Popularity": 0.007912,
+    "URL": "https://lidarr.audio",
+    "Version": "3.1.6.5079-3"
+   },
+   {
+    "Description": "Music collection manager for newsgroup and torrent users.",
+    "FirstSubmitted": 1729135536,
+    "LastModified": 1798712233,
+    "Maintainer": "txtsd",
+    "Name": "lidarr",
+    "NumVotes": 5,
+    "PackageBase": "lidarr",
+    "Popularity": 0.005378,
+    "URL": "https://lidarr.audio",
+    "Version": "3.1.6.5079-5"
+   },
+   {
+    "Description": "Signalyst HQPlayer Embedded HQPlayer - the high-end upsampling multichannel software HD-audio player",
+    "FirstSubmitted": 1412098914,
+    "LastModified": 1798712146,
+    "Maintainer": "blackhole",
+    "Name": "hqplayer-embedded",
+    "NumVotes": 5,
+    "PackageBase": "hqplayer-embedded",
+    "Popularity": 0.0,
+    "URL": "http://www.signalyst.com/custom.html",
+    "Version": "6.3.2-4"
+   },
+   {
+    "Description": "Image manipulation software for scientists",
+    "FirstSubmitted": 1242662346,
+    "LastModified": 1798711706,
+    "Maintainer": "mschu",
+    "Name": "imagej",
+    "NumVotes": 66,
+    "PackageBase": "imagej",
+    "Popularity": 0.0,
+    "URL": "https://imagej.net",
+    "Version": "2:1.54u-1"
+   },
+   {
+    "Description": "Indexer manager/proxy for usenet and torrent users.",
+    "FirstSubmitted": 1729135424,
+    "LastModified": 1798711293,
+    "Maintainer": "txtsd",
+    "Name": "prowlarr",
+    "NumVotes": 8,
+    "PackageBase": "prowlarr",
+    "Popularity": 0.21468,
+    "URL": "https://prowlarr.com",
+    "Version": "3.2.1.5871-2"
+   },
+   {
+    "Description": "Indexer manager/proxy for usenet and torrent users.",
+    "FirstSubmitted": 1728991047,
+    "LastModified": 1798711153,
+    "Maintainer": "txtsd",
+    "Name": "prowlarr-bin",
+    "NumVotes": 22,
+    "PackageBase": "prowlarr-bin",
+    "Popularity": 0.494028,
+    "URL": "https://prowlarr.com",
+    "Version": "3.2.1.5871-2"
+   },
+   {
+    "Description": "Smart PVR for newsgroup and torrent users (develop branch)",
+    "FirstSubmitted": 1729054749,
+    "LastModified": 1798710791,
+    "Maintainer": "txtsd",
+    "Name": "sonarr-develop-bin",
+    "NumVotes": 10,
+    "PackageBase": "sonarr-develop-bin",
+    "Popularity": 0.0,
+    "URL": "https://sonarr.tv",
+    "Version": "5.0.0.3250-2"
+   },
+   {
+    "Description": "Smart PVR for newsgroup and torrent users",
+    "FirstSubmitted": 1728849994,
+    "LastModified": 1798710546,
+    "Maintainer": "txtsd",
+    "Name": "sonarr-bin",
+    "NumVotes": 107,
+    "PackageBase": "sonarr-bin",
+    "Popularity": 0.051767,
+    "URL": "https://sonarr.tv",
+    "Version": "4.0.20.3014-2"
+   },
+   {
+    "Description": "Smart PVR for newsgroup and torrent users",
+    "FirstSubmitted": 1728976300,
+    "LastModified": 1798710235,
+    "Maintainer": "txtsd",
+    "Name": "sonarr",
+    "NumVotes": 7,
+    "PackageBase": "sonarr",
+    "Popularity": 0.209749,
+    "URL": "https://sonarr.tv",
+    "Version": "4.0.20.3014-4"
+   },
+   {
+    "Description": "Virtual terminal *tris clone",
+    "FirstSubmitted": 1200683709,
+    "LastModified": 1798710220,
+    "Maintainer": "kleintux",
+    "Name": "vitetris",
+    "NumVotes": 68,
+    "PackageBase": "vitetris",
+    "Popularity": 0.025103,
+    "URL": "http://victornils.net/tetris",
+    "Version": "0.59.1-4"
+   },
+   {
+    "Description": "An unofficial WhatsApp desktop application for Linux.",
+    "FirstSubmitted": 1755104968,
+    "LastModified": 1798709734,
+    "Maintainer": "Freso",
+    "Name": "wasistlos",
+    "NumVotes": 66,
+    "PackageBase": "wasistlos",
+    "Popularity": 0.00733,
+    "URL": "https://github.com/xeco23/WasIstLos",
+    "Version": "1.7.0-2"
+   },
+   {
+    "Description": "SystemVerilog Language Services",
+    "FirstSubmitted": 1628965303,
+    "LastModified": 1798709294,
+    "Maintainer": "ppalazon",
+    "Name": "slang-verilog",
+    "NumVotes": 5,
+    "PackageBase": "slang-verilog",
+    "Popularity": 0.037768,
+    "URL": "https://github.com/MikePopoloski/slang",
+    "Version": "12.3-1"
+   },
+   {
+    "Description": "Send push notifications to your phone or desktop (upstream bin)",
+    "FirstSubmitted": 1639580021,
+    "LastModified": 1798708791,
+    "Maintainer": "txtsd",
+    "Name": "ntfysh-bin",
+    "NumVotes": 23,
+    "PackageBase": "ntfysh-bin",
+    "Popularity": 1.619581,
+    "URL": "https://github.com/binwiederhier/ntfy",
+    "Version": "2.41.0-1"
+   },
+   {
+    "Description": "Diablo devolved for linux (main package)",
+    "FirstSubmitted": 1574014216,
+    "LastModified": 1798708483,
+    "Maintainer": "robertfoster",
+    "Name": "devilutionx",
+    "NumVotes": 21,
+    "PackageBase": "devilutionx",
+    "Popularity": 0.32524,
+    "URL": "https://github.com/diasurgical/devilutionX",
+    "Version": "1.5.6-1"
+   },
+   {
+    "Description": "Additional fonts for DevilutionX",
+    "FirstSubmitted": 1574014216,
+    "LastModified": 1798708483,
+    "Maintainer": "robertfoster",
+    "Name": "devilutionx-fonts",
+    "NumVotes": 21,
+    "PackageBase": "devilutionx",
+    "Popularity": 0.32524,
+    "URL": "https://github.com/diasurgical/devilutionX",
+    "Version": "1.5.6-1"
+   },
+   {
+    "Description": "Additional voices for DevilutionX",
+    "FirstSubmitted": 1574014216,
+    "LastModified": 1798708483,
+    "Maintainer": "robertfoster",
+    "Name": "devilutionx-voices",
+    "NumVotes": 21,
+    "PackageBase": "devilutionx",
+    "Popularity": 0.32524,
+    "URL": "https://github.com/diasurgical/devilutionX",
+    "Version": "1.5.6-1"
+   },
+   {
+    "Description": "Free OpenGL rally car racing game",
+    "FirstSubmitted": 1195600924,
+    "LastModified": 1798708364,
+    "Maintainer": "kleintux",
+    "Name": "trigger",
+    "NumVotes": 17,
+    "PackageBase": "trigger",
+    "Popularity": 1e-05,
+    "URL": "https://sourceforge.net/projects/trigger-rally/",
+    "Version": "0.6.7-1"
+   },
+   {
+    "Description": "Comic reader for cross-platform reading and managing your digital comic collection.",
+    "FirstSubmitted": 1404660903,
+    "LastModified": 1798707853,
+    "Maintainer": "selmf",
+    "Name": "yacreader",
+    "NumVotes": 51,
+    "PackageBase": "yacreader",
+    "Popularity": 0.201582,
+    "URL": "http://www.yacreader.com",
+    "Version": "10.6.0-1"
+   },
+   {
+    "Description": "Headless YACReaderLibrary server for use with YACReader for iOS.",
+    "FirstSubmitted": 1404660903,
+    "LastModified": 1798707853,
+    "Maintainer": "selmf",
+    "Name": "yacreaderlibraryserver",
+    "NumVotes": 51,
+    "PackageBase": "yacreader",
+    "Popularity": 0.201582,
+    "URL": "http://www.yacreader.com",
+    "Version": "10.6.0-1"
+   },
+   {
+    "Description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+    "FirstSubmitted": 1723040915,
+    "LastModified": 1798706835,
+    "Maintainer": "Latipun",
+    "Name": "yazi-nightly-bin",
+    "NumVotes": 5,
+    "PackageBase": "yazi-nightly-bin",
+    "Popularity": 2e-06,
+    "URL": "https://yazi-rs.github.io",
+    "Version": "26.9.1.20261231.7bce957-1"
+   },
+   {
+    "Description": "Qoder 全新形态，以编程智能体为核心引擎，从想法到实现，轻松搞定。",
+    "FirstSubmitted": 1780449354,
+    "LastModified": 1798705020,
+    "Maintainer": "zxp19821005",
+    "Name": "qoder-cn-bin",
+    "NumVotes": 5,
+    "PackageBase": "qoder-cn-bin",
+    "Popularity": 0.430235,
+    "URL": "https://qoder.cn",
+    "Version": "0.6.13-1"
+   },
+   {
+    "Description": "Movie organizer/manager for usenet and torrent users",
+    "FirstSubmitted": 1728980271,
+    "LastModified": 1798703172,
+    "Maintainer": "txtsd",
+    "Name": "radarr-bin",
+    "NumVotes": 66,
+    "PackageBase": "radarr-bin",
+    "Popularity": 0.185042,
+    "URL": "https://radarr.video",
+    "Version": "7.1.2.11103-2"
+   },
+   {
+    "Description": "Strata Terminal: run big AI models locally with an OpenAI/Anthropic-compatible API (prebuilt)",
+    "FirstSubmitted": 1792903278,
+    "LastModified": 1798703099,
+    "Maintainer": "duanluan",
+    "Name": "strata-terminal-bin",
+    "NumVotes": 8,
+    "PackageBase": "strata-terminal-bin",
+    "Popularity": 5.648192,
+    "URL": "https://github.com/Niko1221/Strata",
+    "Version": "0.1.99-1"
+   },
+   {
+    "Description": "A Free and Open Source tool for Linux users to reduce and prevent repetitive strain injury (RSI).",
+    "FirstSubmitted": 1477370039,
+    "LastModified": 1798702513,
+    "Maintainer": "gobinath",
+    "Name": "safeeyes",
+    "NumVotes": 65,
+    "PackageBase": "safeeyes",
+    "Popularity": 0.022532,
+    "URL": "https://github.com/slgobinath/safeeyes",
+    "Version": "3.7.91-1"
+   },
+   {
+    "Description": "Movie organizer/manager for usenet and torrent users",
+    "FirstSubmitted": 1728985197,
+    "LastModified": 1798702284,
+    "Maintainer": "txtsd",
+    "Name": "radarr",
+    "NumVotes": 7,
+    "PackageBase": "radarr",
+    "Popularity": 0.053764,
+    "URL": "https://radarr.video",
+    "Version": "7.1.2.11103-2"
+   },
+   {
+    "Description": "Use many torrent trackers with software that supports torznab/potato feeds.",
+    "FirstSubmitted": 1604162550,
+    "LastModified": 1798701031,
+    "Maintainer": "flipee",
+    "Name": "jackett-bin",
+    "NumVotes": 29,
+    "PackageBase": "jackett-bin",
+    "Popularity": 1.582939,
+    "URL": "https://github.com/Jackett/Jackett",
+    "Version": "0.25.360-2"
+   },
+   {
+    "Description": "Use many torrent trackers with software that supports torznab/potato feeds.",
+    "FirstSubmitted": 1434758780,
+    "LastModified": 1798700772,
+    "Maintainer": "txtsd",
+    "Name": "jackett",
+    "NumVotes": 54,
+    "PackageBase": "jackett",
+    "Popularity": 0.000103,
+    "URL": "https://github.com/Jackett/Jackett",
+    "Version": "0.25.360-2"
+   },
+   {
+    "Description": "Parallel Browser Project: web browser written in Rust",
+    "FirstSubmitted": 1736651936,
+    "LastModified": 1798700767,
+    "Maintainer": "txtsd",
+    "Name": "servo-nightly-bin",
+    "NumVotes": 40,
+    "PackageBase": "servo-nightly-bin",
+    "Popularity": 0.369721,
+    "URL": "https://servo.org",
+    "Version": "20261230-1"
+   },
+   {
+    "Description": "Automatically synchronize recommended settings from the TRaSH guides to your Sonarr/Radarr instances",
+    "FirstSubmitted": 1729161151,
+    "LastModified": 1798700411,
+    "Maintainer": "txtsd",
+    "Name": "recyclarr-bin",
+    "NumVotes": 5,
+    "PackageBase": "recyclarr-bin",
+    "Popularity": 0.024667,
+    "URL": "https://recyclarr.dev",
+    "Version": "9.3.0-2"
+   },
+   {
+    "Description": "A proxy server to bypass Cloudflare protection",
+    "FirstSubmitted": 1679356566,
+    "LastModified": 1798699733,
+    "Maintainer": "txtsd",
+    "Name": "flaresolverr-bin",
+    "NumVotes": 7,
+    "PackageBase": "flaresolverr-bin",
+    "Popularity": 1.48005,
+    "URL": "https://github.com/FlareSolverr/FlareSolverr",
+    "Version": "3.5.2-2"
    },
    {
     "Description": "A cross-platform automation and configuration tool/framework",
     "FirstSubmitted": 1480198573,
-    "LastModified": 1798628687,
+    "LastModified": 1798696834,
     "Maintainer": "ChrisTX",
     "Name": "powershell",
     "NumVotes": 94,
@@ -1771,400 +2107,64 @@
     "Version": "7.7.1-1"
    },
    {
-    "Description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
-    "FirstSubmitted": 1752837136,
-    "LastModified": 1798628505,
-    "Maintainer": "lufog",
-    "Name": "throne-bin",
-    "NumVotes": 33,
-    "PackageBase": "throne-bin",
-    "Popularity": 1.958034,
-    "URL": "https://throneproj.github.io",
-    "Version": "1.5.0-1"
-   },
-   {
-    "Description": "Go minifiers for web formats.",
-    "FirstSubmitted": 1587688675,
-    "LastModified": 1798628493,
+    "Description": ":electron: Another Mihomo GUI.",
+    "FirstSubmitted": 1762673841,
+    "LastModified": 1798696691,
     "Maintainer": "zxp19821005",
-    "Name": "minify-bin",
+    "Name": "clash-party-bin",
     "NumVotes": 5,
-    "PackageBase": "minify-bin",
-    "Popularity": 0.021356,
-    "URL": "https://go.tacodewolff.nl/minify",
-    "Version": "2.25.1-1"
+    "PackageBase": "clash-party-bin",
+    "Popularity": 0.087793,
+    "URL": "https://clashparty.org/",
+    "Version": "2.0.6-2"
    },
    {
-    "Description": "Grok Bot desktop agent",
-    "FirstSubmitted": 1787207880,
-    "LastModified": 1798628480,
-    "Maintainer": "falser",
-    "Name": "grok-bot-bin",
-    "NumVotes": 10,
-    "PackageBase": "grok-bot-bin",
-    "Popularity": 2.805099,
-    "URL": "https://cursor.com",
-    "Version": "1.17.0-1"
+    "Description": "Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and more",
+    "FirstSubmitted": 1590234297,
+    "LastModified": 1798696441,
+    "Maintainer": "notnightbut",
+    "Name": "beekeeper-studio-bin",
+    "NumVotes": 34,
+    "PackageBase": "beekeeper-studio-bin",
+    "Popularity": 0.794156,
+    "URL": "https://github.com/beekeeper-studio/beekeeper-studio",
+    "Version": "6.3.7-1"
    },
    {
-    "Description": "Realtime collaborative visual editor with zero knowledge server",
-    "FirstSubmitted": 1560012009,
-    "LastModified": 1798628346,
-    "Maintainer": "buzo",
-    "Name": "cryptpad",
-    "NumVotes": 12,
-    "PackageBase": "cryptpad",
-    "Popularity": 2.3e-05,
-    "URL": "https://github.com/cryptpad/cryptpad",
-    "Version": "2026.10.2-3"
+    "Description": "Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and more",
+    "FirstSubmitted": 1592255675,
+    "LastModified": 1798696384,
+    "Maintainer": "rathboma",
+    "Name": "beekeeper-studio-appimage",
+    "NumVotes": 5,
+    "PackageBase": "beekeeper-studio-appimage",
+    "Popularity": 0.0,
+    "URL": "https://beekeeperstudio.io/",
+    "Version": "6.3.7-1"
    },
    {
-    "Description": "CrowdSec bouncer for Nginx",
-    "FirstSubmitted": 1696921862,
-    "LastModified": 1798628338,
-    "Maintainer": "ChrisTX",
-    "Name": "crowdsec-nginx-bouncer",
+    "Description": "A cross-platform desktop All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+    "FirstSubmitted": 1758875519,
+    "LastModified": 1798695871,
+    "Maintainer": "czyt",
+    "Name": "cc-switch-bin",
     "NumVotes": 6,
-    "PackageBase": "crowdsec-nginx-bouncer",
-    "Popularity": 0.007729,
-    "URL": "https://github.com/crowdsecurity/cs-nginx-bouncer",
-    "Version": "1.2.6-1"
+    "PackageBase": "cc-switch-bin",
+    "Popularity": 0.035261,
+    "URL": "https://github.com/farion1231/cc-switch",
+    "Version": "4.0.66-1"
    },
    {
-    "Description": "Open-source modding framework for creating and managing Steam Client themes and plugins",
-    "FirstSubmitted": 1778182689,
-    "LastModified": 1798628257,
-    "Maintainer": "TheElevatedOne",
-    "Name": "millennium-bin",
-    "NumVotes": 7,
-    "PackageBase": "millennium-bin",
-    "Popularity": 0.357658,
-    "URL": "https://github.com/SteamClientHomebrew/Millennium",
-    "Version": "3.10.1_beta.1-1"
-   },
-   {
-    "Description": "An Electron-based Stremio client with plugins and themes support. It runs the Stremio Service automatically and loads the web version of Stremio.",
-    "FirstSubmitted": 1742467630,
-    "LastModified": 1798628181,
+    "Description": "uTools Utilities.新一代效率工具平台,自由组合插件应用,打造专属你的趁手工具集",
+    "FirstSubmitted": 1699415955,
+    "LastModified": 1798695596,
     "Maintainer": "zxp19821005",
-    "Name": "stremio-enhanced-bin",
-    "NumVotes": 11,
-    "PackageBase": "stremio-enhanced-bin",
-    "Popularity": 0.355594,
-    "URL": "https://discord.gg/jDsgcehrp7",
-    "Version": "1.4.0-1"
-   },
-   {
-    "Description": "Beautiful Gemini Client",
-    "FirstSubmitted": 1602359159,
-    "LastModified": 1798627530,
-    "Maintainer": "Roshless",
-    "Name": "lagrange",
-    "NumVotes": 48,
-    "PackageBase": "lagrange",
-    "Popularity": 1.46381,
-    "URL": "https://git.skyjake.fi/skyjake/lagrange",
-    "Version": "2.0.7-1"
-   },
-   {
-    "Description": "Beautiful Gemini Client",
-    "FirstSubmitted": 1602359159,
-    "LastModified": 1798627530,
-    "Maintainer": "Roshless",
-    "Name": "lagrange-common",
-    "NumVotes": 48,
-    "PackageBase": "lagrange",
-    "Popularity": 1.46381,
-    "URL": "https://git.skyjake.fi/skyjake/lagrange",
-    "Version": "2.0.7-1"
-   },
-   {
-    "Description": "Beautiful Gemini Client",
-    "FirstSubmitted": 1602359159,
-    "LastModified": 1798627530,
-    "Maintainer": "Roshless",
-    "Name": "clagrange",
-    "NumVotes": 48,
-    "PackageBase": "lagrange",
-    "Popularity": 1.46381,
-    "URL": "https://git.skyjake.fi/skyjake/lagrange",
-    "Version": "2.0.7-1"
-   },
-   {
-    "Description": "Cloud & Desktop IDE Platform",
-    "FirstSubmitted": 1587225329,
-    "LastModified": 1798626920,
-    "Maintainer": "ccorn",
-    "Name": "theia-electron",
-    "NumVotes": 19,
-    "PackageBase": "theia-electron",
-    "Popularity": 0.0,
-    "URL": "https://www.theia-ide.org/",
-    "Version": "1.78.1-1"
-   },
-   {
-    "Description": "Kyocera Printing Package for many Kyocera printers (stripped of kdialog10).",
-    "FirstSubmitted": 1509966833,
-    "LastModified": 1798625956,
-    "Maintainer": "HartmutS",
-    "Name": "kyocera_universal",
-    "NumVotes": 9,
-    "PackageBase": "kyocera_universal",
-    "Popularity": 0.064425,
-    "URL": "https://www.kyocera.com/",
-    "Version": "10.1.20260709-4"
-   },
-   {
-    "Description": "Fork of Lightly (A modern style for Qt applications)",
-    "FirstSubmitted": 1734818571,
-    "LastModified": 1798625026,
-    "Maintainer": "DeltaCopy",
-    "Name": "darkly",
-    "NumVotes": 10,
-    "PackageBase": "darkly",
-    "Popularity": 0.023922,
-    "URL": "https://github.com/Bali10050/darkly",
-    "Version": "0.6.4-1"
-   },
-   {
-    "Description": "Dockerfile linter, validate inline bash, written in Haskell",
-    "FirstSubmitted": 1547839047,
-    "LastModified": 1798624880,
-    "Maintainer": "aminvakil",
-    "Name": "hadolint",
+    "Name": "utools-bin",
     "NumVotes": 6,
-    "PackageBase": "hadolint",
-    "Popularity": 0.996726,
-    "URL": "https://github.com/hadolint/hadolint/",
-    "Version": "2.19.0-1"
-   },
-   {
-    "Description": "Fork of Lightly (A modern style for Qt applications)",
-    "FirstSubmitted": 1734819516,
-    "LastModified": 1798624878,
-    "Maintainer": "DeltaCopy",
-    "Name": "darkly-bin",
-    "NumVotes": 30,
-    "PackageBase": "darkly-bin",
-    "Popularity": 1.745881,
-    "URL": "https://github.com/Bali10050/darkly",
-    "Version": "0.6.4-1"
-   },
-   {
-    "Description": "Free and open source software for video recording and live streaming. With everything except service integrations. Plus my bind interface PR, and sometimes backported fixes",
-    "FirstSubmitted": 1616016263,
-    "LastModified": 1798623644,
-    "Maintainer": "tytan652",
-    "Name": "obs-studio-tytan652",
-    "NumVotes": 62,
-    "PackageBase": "obs-studio-tytan652",
-    "Popularity": 0.103466,
-    "URL": "https://github.com/obsproject/obs-studio",
-    "Version": "33.1.0-1"
-   },
-   {
-    "Description": "Free and open source software for video recording and live streaming. With everything except service integration",
-    "FirstSubmitted": 1604568980,
-    "LastModified": 1798623587,
-    "Maintainer": "tytan652",
-    "Name": "obs-studio-browser",
-    "NumVotes": 31,
-    "PackageBase": "obs-studio-browser",
-    "Popularity": 0.013796,
-    "URL": "https://github.com/obsproject/obs-studio",
-    "Version": "33.1.0-1"
-   },
-   {
-    "Description": "Jitsi Meet Videobridge binary",
-    "FirstSubmitted": 1584201703,
-    "LastModified": 1798621089,
-    "Maintainer": "celogeek",
-    "Name": "jitsi-videobridge-bin",
-    "NumVotes": 7,
-    "PackageBase": "jitsi-videobridge-bin",
-    "Popularity": 0.0,
-    "URL": "https://jitsi.org/jitsi-meet/",
-    "Version": "2.3+388+g12f06af94-2"
-   },
-   {
-    "Description": "Jitsi Meet Web binary",
-    "FirstSubmitted": 1584201774,
-    "LastModified": 1798621075,
-    "Maintainer": "celogeek",
-    "Name": "jitsi-meet-bin",
-    "NumVotes": 14,
-    "PackageBase": "jitsi-meet-bin",
-    "Popularity": 1e-06,
-    "URL": "https://jitsi.org/jitsi-meet/",
-    "Version": "1.0.9754-2"
-   },
-   {
-    "Description": "JItsi meet COnference FOcus binary",
-    "FirstSubmitted": 1584201739,
-    "LastModified": 1798621071,
-    "Maintainer": "celogeek",
-    "Name": "jicofo-bin",
-    "NumVotes": 8,
-    "PackageBase": "jicofo-bin",
-    "Popularity": 0.0,
-    "URL": "https://jitsi.org/jitsi-meet/",
-    "Version": "1.0+1251-2"
-   },
-   {
-    "Description": "A self-hosted game stream host for Moonlight",
-    "FirstSubmitted": 1729335877,
-    "LastModified": 1798621025,
-    "Maintainer": "Archttila",
-    "Name": "sunshine-beta-bin",
-    "NumVotes": 6,
-    "PackageBase": "sunshine-beta-bin",
-    "Popularity": 0.025393,
-    "URL": "https://app.lizardbyte.dev",
-    "Version": "2026.1230.35850-1"
-   },
-   {
-    "Description": "Normalize loudness of audio and video files using FFmpeg",
-    "FirstSubmitted": 1555188563,
-    "LastModified": 1798620879,
-    "Maintainer": "willemw",
-    "Name": "ffmpeg-normalize",
-    "NumVotes": 9,
-    "PackageBase": "ffmpeg-normalize",
-    "Popularity": 0.001309,
-    "URL": "https://github.com/slhck/ffmpeg-normalize",
-    "Version": "1.47.9-1"
-   },
-   {
-    "Description": "Build cross platform desktop apps with web technologies — prebuilt",
-    "FirstSubmitted": 1787893528,
-    "LastModified": 1798620310,
-    "Maintainer": "zxp19821005",
-    "Name": "electron45-bin",
-    "NumVotes": 5,
-    "PackageBase": "electron45-bin",
-    "Popularity": 3.281887,
-    "URL": "https://electronjs.org",
-    "Version": "45.8.3-1"
-   },
-   {
-    "Description": "An agentic AI IDE with spec-driven development from prototype to production",
-    "FirstSubmitted": 1764485884,
-    "LastModified": 1798620039,
-    "Maintainer": "AlphaLynx",
-    "Name": "kiro-ide",
-    "NumVotes": 15,
-    "PackageBase": "kiro-ide",
-    "Popularity": 0.805478,
-    "URL": "https://kiro.dev/",
-    "Version": "2:1.7.115-1"
-   },
-   {
-    "Description": "The desktop shell for the Caelestia dotfiles",
-    "FirstSubmitted": 1756391263,
-    "LastModified": 1798619970,
-    "Maintainer": "Soramane",
-    "Name": "caelestia-shell",
-    "NumVotes": 10,
-    "PackageBase": "caelestia-shell",
-    "Popularity": 0.711101,
-    "URL": "https://github.com/caelestia-dots/shell",
-    "Version": "2.7.0-4"
-   },
-   {
-    "Description": "Layer-based image and photo editor (prebuilt binaries)",
-    "FirstSubmitted": 1791190156,
-    "LastModified": 1798619965,
-    "Maintainer": "modinfo",
-    "Name": "photocraft-bin",
-    "NumVotes": 22,
-    "PackageBase": "photocraft-bin",
-    "Popularity": 6.244437,
-    "URL": "https://github.com/storytold/photocraft",
-    "Version": "0.25.0-1"
-   },
-   {
-    "Description": "a SIP and IAX2 VoIP softphone",
-    "FirstSubmitted": 1703262848,
-    "LastModified": 1798619502,
-    "Maintainer": "aminvakil",
-    "Name": "zoiper-bin",
-    "NumVotes": 62,
-    "PackageBase": "zoiper-bin",
-    "Popularity": 0.0,
-    "URL": "https://www.zoiper.com/",
-    "Version": "5.6.17-1"
-   },
-   {
-    "Description": "Nightly desktop control surface for local coding agents",
-    "FirstSubmitted": 1776470037,
-    "LastModified": 1798619113,
-    "Maintainer": "maria_rcks",
-    "Name": "t3code-nightly-bin",
-    "NumVotes": 9,
-    "PackageBase": "t3code-nightly-bin",
-    "Popularity": 2.555668,
-    "URL": "https://github.com/pingdotgg/t3code",
-    "Version": "0.1.19_nightly.20261230.7019-1"
-   },
-   {
-    "Description": "The web version of Tidal running in electron with hifi support thanks to widevine.",
-    "FirstSubmitted": 1733428600,
-    "LastModified": 1798618308,
-    "Maintainer": "zuckerschnecke",
-    "Name": "tidal-hifi",
-    "NumVotes": 6,
-    "PackageBase": "tidal-hifi",
-    "Popularity": 0.085056,
-    "URL": "https://github.com/Mastermindzh/tidal-hifi",
-    "Version": "9.1.0-1"
-   },
-   {
-    "Description": "Security analysis and intelligence platform for the AUR ecosystem",
-    "FirstSubmitted": 1787665985,
-    "LastModified": 1798617453,
-    "Maintainer": "emiliano-go",
-    "Name": "trustsight",
-    "NumVotes": 5,
-    "PackageBase": "trustsight",
-    "Popularity": 1.14575,
-    "URL": "https://github.com/emiliano-go/trustsight",
-    "Version": "0.34.0-1"
-   },
-   {
-    "Description": "AI-first coding environment",
-    "FirstSubmitted": 1717943276,
-    "LastModified": 1798616612,
-    "Maintainer": "g.schulz",
-    "Name": "cursor-bin",
-    "NumVotes": 97,
-    "PackageBase": "cursor-bin",
-    "Popularity": 0.978814,
-    "URL": "https://www.cursor.com",
-    "Version": "3.37.7-1"
-   },
-   {
-    "Description": "Official package for Zen's nightly release, a privacy-focused, feature packed Firefox-based web browser",
-    "FirstSubmitted": 1728430637,
-    "LastModified": 1798616368,
-    "Maintainer": "Larvey",
-    "Name": "zen-twilight-bin",
-    "NumVotes": 11,
-    "PackageBase": "zen-twilight-bin",
-    "Popularity": 0.010234,
-    "URL": "https://github.com/zen-browser/desktop",
-    "Version": "1.29t.2026.12.29-1"
-   },
-   {
-    "Description": "A free, open-source application for downloading and managing your Audible audiobooks",
-    "FirstSubmitted": 1673475515,
-    "LastModified": 1798616309,
-    "Maintainer": "mhdi",
-    "Name": "libation",
-    "NumVotes": 15,
-    "PackageBase": "libation",
-    "Popularity": 0.072631,
-    "URL": "https://getlibation.com",
-    "Version": "14.6.0-1"
+    "PackageBase": "utools-bin",
+    "Popularity": 0.058909,
+    "URL": "https://www.u-tools.cn",
+    "Version": "8.1.2-1"
    }
   ],
   "vcs": [
@@ -2188,7 +2188,7 @@
     "Name": "umbriel-git",
     "NumVotes": 15,
     "PackageBase": "umbriel-git",
-    "Popularity": 4.698771,
+    "Popularity": 4.075482,
     "URL": "https://github.com/noctalia-dev/umbriel",
     "Version": "1:0.1.0.r1225.2339fc3-5"
    },
@@ -2203,6 +2203,18 @@
     "Popularity": 3.582928,
     "URL": "https://github.com/cryzed/bin",
     "Version": "r150.3a626c5-1"
+   },
+   {
+    "Description": "A Linux kernel driver that exposes access to the SMU (System Management Unit) for certain AMD Ryzen Processors",
+    "FirstSubmitted": 1602430560,
+    "LastModified": 1749972825,
+    "Maintainer": "moson",
+    "Name": "ryzen_smu-dkms-git",
+    "NumVotes": 29,
+    "PackageBase": "ryzen_smu-dkms-git",
+    "Popularity": 3.295532,
+    "URL": "https://github.com/amkillam/ryzen_smu",
+    "Version": "181.9f9569f-1"
    },
    {
     "Description": "Kwi is a modern and fast terminal for KDE Plasma and other desktops built on libghostty-vt",
@@ -2227,18 +2239,6 @@
     "Popularity": 2.765099,
     "URL": "https://radicle.network/nodes/iris.radicle.network/rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b",
     "Version": "0.3.3.r30.g868b0c8-1"
-   },
-   {
-    "Description": "A Linux kernel driver that exposes access to the SMU (System Management Unit) for certain AMD Ryzen Processors",
-    "FirstSubmitted": 1602430560,
-    "LastModified": 1749972825,
-    "Maintainer": "moson",
-    "Name": "ryzen_smu-dkms-git",
-    "NumVotes": 29,
-    "PackageBase": "ryzen_smu-dkms-git",
-    "Popularity": 2.692339,
-    "URL": "https://github.com/amkillam/ryzen_smu",
-    "Version": "181.9f9569f-1"
    },
    {
     "Description": "Torify the system with multiple tor exit nodes and load balance",
@@ -2275,18 +2275,6 @@
     "Popularity": 1.499542,
     "URL": "https://github.com/aleferri/b43-next",
     "Version": "r747.9805893-1"
-   },
-   {
-    "Description": "An advanced digital photo management application",
-    "FirstSubmitted": 1296989647,
-    "LastModified": 1796095763,
-    "Maintainer": "Karlach-xd",
-    "Name": "digikam-git",
-    "NumVotes": 27,
-    "PackageBase": "digikam-git",
-    "Popularity": 1.497174,
-    "URL": "https://www.digikam.org/",
-    "Version": "9.2.0.r66.6ac14bf0a2-1"
    },
    {
     "Description": "A flexible client for the AUR",
@@ -2337,6 +2325,18 @@
     "Version": "r11.ea55f66-1"
    },
    {
+    "Description": "An advanced digital photo management application",
+    "FirstSubmitted": 1296989647,
+    "LastModified": 1796095763,
+    "Maintainer": "Karlach-xd",
+    "Name": "digikam-git",
+    "NumVotes": 27,
+    "PackageBase": "digikam-git",
+    "Popularity": 1.298698,
+    "URL": "https://www.digikam.org/",
+    "Version": "9.2.0.r66.6ac14bf0a2-1"
+   },
+   {
     "Description": "The great gaming migration to Linuxc",
     "FirstSubmitted": 1781493625,
     "LastModified": 1781493625,
@@ -2359,18 +2359,6 @@
     "Popularity": 1.257757,
     "URL": "https://www.gtk.org/",
     "Version": "r22068.0675b80da-4"
-   },
-   {
-    "Description": "A simple GTK3-based joystick tester and calibrator",
-    "FirstSubmitted": 1338948041,
-    "LastModified": 1797458675,
-    "Maintainer": "fermino",
-    "Name": "jstest-gtk-git",
-    "NumVotes": 129,
-    "PackageBase": "jstest-gtk-git",
-    "Popularity": 1.238729,
-    "URL": "https://github.com/Grumbel/jstest-gtk",
-    "Version": "0.1.0.r163.gd910b1c-2"
    },
    {
     "Description": "Virtual keyboard input tool for KDE Plasma Wayland (kde-fake-input protocol)",
@@ -2481,18 +2469,6 @@
     "Version": "r2871.c70bbce3-2"
    },
    {
-    "Description": "Port of Facebook's LLaMA model in C/C++ (with Vulkan optimizations)",
-    "FirstSubmitted": 1731703168,
-    "LastModified": 1798290745,
-    "Maintainer": "rubin55",
-    "Name": "llama.cpp-vulkan-git",
-    "NumVotes": 6,
-    "PackageBase": "llama.cpp-vulkan-git",
-    "Popularity": 1.169926,
-    "URL": "https://github.com/ggerganov/llama.cpp",
-    "Version": "b13710-2"
-   },
-   {
     "Description": "Zapret-Rust TUI for DPI bypass (git version)",
     "FirstSubmitted": 1790015000,
     "LastModified": 1790017113,
@@ -2503,30 +2479,6 @@
     "Popularity": 1.152412,
     "URL": "https://github.com/Sergeydigl3/zapret-discord-youtube-rust",
     "Version": "2.1.0.r4.g76540dc-4"
-   },
-   {
-    "Description": "Wallpaper Engine integration for KDE Plasma 6 (native C++, no Python)",
-    "FirstSubmitted": 1768070336,
-    "LastModified": 1795797048,
-    "Maintainer": "RainyPixel",
-    "Name": "wallpaper-engine-kde-plugin-git",
-    "NumVotes": 8,
-    "PackageBase": "wallpaper-engine-kde-plugin-git",
-    "Popularity": 1.13901,
-    "URL": "https://github.com/RainyPixel/wallpaper-engine-kde-plugin",
-    "Version": "0.9.0.r762.gf470d34-1"
-   },
-   {
-    "Description": "Desktop shell for wayland compositors built with Quickshell & GO (git)",
-    "FirstSubmitted": 1792777162,
-    "LastModified": 1797392021,
-    "Maintainer": "bbedward",
-    "Name": "dux-shell-git",
-    "NumVotes": 11,
-    "PackageBase": "dux-shell-git",
-    "Popularity": 1.136919,
-    "URL": "https://github.com/duxlabs-dev/dux-shell",
-    "Version": "2.1.0.r606.gbc6fab8-1"
    },
    {
     "Description": "A GTK-based polkit authentication agent",
@@ -2577,6 +2529,18 @@
     "Version": "26.04.r22.g43ce122-1"
    },
    {
+    "Description": "A simple GTK3-based joystick tester and calibrator",
+    "FirstSubmitted": 1338948041,
+    "LastModified": 1797458675,
+    "Maintainer": "fermino",
+    "Name": "jstest-gtk-git",
+    "NumVotes": 129,
+    "PackageBase": "jstest-gtk-git",
+    "Popularity": 1.075084,
+    "URL": "https://github.com/Grumbel/jstest-gtk",
+    "Version": "0.1.0.r163.gd910b1c-2"
+   },
+   {
     "Description": "The 'Activate Windows' watermark ported to Linux with Xlib and cairo in C",
     "FirstSubmitted": 1649064717,
     "LastModified": 1770591455,
@@ -2600,18 +2564,6 @@
     "Popularity": 1.054083,
     "URL": "https://aerc-mail.org/",
     "Version": "0.15.2.r131.ga5d6a70-1"
-   },
-   {
-    "Description": "QMPlay2 is a video and audio player which can play most formats and codecs",
-    "FirstSubmitted": 1411561337,
-    "LastModified": 1797867733,
-    "Maintainer": "zaps166",
-    "Name": "qmplay2-git",
-    "NumVotes": 14,
-    "PackageBase": "qmplay2-git",
-    "Popularity": 1.053212,
-    "URL": "https://github.com/zaps166/QMPlay2",
-    "Version": "26.12.21.r0.g80d8203c-1"
    },
    {
     "Description": "A configuration manager for Arch Linux",
@@ -2638,18 +2590,6 @@
     "Version": "2.0.0.r1170.g1e2f8037-2"
    },
    {
-    "Description": "Hide windows to the system tray, similar to KDocker but in the form of a KWin Script that works on Wayland",
-    "FirstSubmitted": 1758529492,
-    "LastModified": 1758529492,
-    "Maintainer": "luisbocanegra",
-    "Name": "kwin-minimize2tray-git",
-    "NumVotes": 6,
-    "PackageBase": "kwin-minimize2tray-git",
-    "Popularity": 1.040158,
-    "URL": "https://github.com/luisbocanegra/kwin-minimize2tray",
-    "Version": "r27.33eb2f2-1"
-   },
-   {
     "Description": "Multi-system emulator (NES, SNES, GB, GBA, PCE, SMS/GG, WS)",
     "FirstSubmitted": 1775994766,
     "LastModified": 1784972090,
@@ -2674,16 +2614,16 @@
     "Version": "2.4.9.r1.g69a36c4-1"
    },
    {
-    "Description": "A GPU-accelerated cross-platform terminal emulator and multiplexer",
-    "FirstSubmitted": 1539730113,
-    "LastModified": 1797461050,
-    "Maintainer": "xiota",
-    "Name": "wezterm-git",
-    "NumVotes": 23,
-    "PackageBase": "wezterm-git",
-    "Popularity": 1.021221,
-    "URL": "https://github.com/wezterm/wezterm",
-    "Version": "20240203.110809.r1019.gd8534fd-2"
+    "Description": "Port of Facebook's LLaMA model in C/C++ (with Vulkan optimizations)",
+    "FirstSubmitted": 1731703168,
+    "LastModified": 1798290745,
+    "Maintainer": "rubin55",
+    "Name": "llama.cpp-vulkan-git",
+    "NumVotes": 6,
+    "PackageBase": "llama.cpp-vulkan-git",
+    "Popularity": 1.014723,
+    "URL": "https://github.com/ggerganov/llama.cpp",
+    "Version": "b13710-2"
    },
    {
     "Description": "A community sourced database of game controller mappings to be used with SDL2 Game Controller functionality",
@@ -2708,6 +2648,18 @@
     "Popularity": 1.007015,
     "URL": "https://github.com/OmarCastro/cmd-polkit",
     "Version": "r268.0b52f76-1"
+   },
+   {
+    "Description": "Sugar Candy is the sweetest login theme available for the SDDM display manager.",
+    "FirstSubmitted": 1595680718,
+    "LastModified": 1735155702,
+    "Maintainer": "nathanchere",
+    "Name": "sddm-sugar-candy-git",
+    "NumVotes": 11,
+    "PackageBase": "sddm-sugar-candy-git",
+    "Popularity": 1.005688,
+    "URL": "https://store.kde.org/p/1312658/",
+    "Version": "1.6r42.d31dbf5-1"
    },
    {
     "Description": "A fork of password-store that uses age as backend.",
@@ -2782,6 +2734,18 @@
     "Version": "r1294.cfb5722-1"
    },
    {
+    "Description": "Like neofetch, but much faster because written in c",
+    "FirstSubmitted": 1613686592,
+    "LastModified": 1714209955,
+    "Maintainer": "FabioLolix",
+    "Name": "fastfetch-git",
+    "NumVotes": 16,
+    "PackageBase": "fastfetch-git",
+    "Popularity": 1.000002,
+    "URL": "https://github.com/fastfetch-cli/fastfetch",
+    "Version": "2.10.2.r14.g74c89cc0-2"
+   },
+   {
     "Description": "Nice-looking lightweight console ASCII line charts, using C++, no dependencies.",
     "FirstSubmitted": 1798340612,
     "LastModified": 1798340612,
@@ -2854,16 +2818,16 @@
     "Version": "2.8.2.250320.4b5c2a3d7-1"
    },
    {
-    "Description": "Self-hosting systems language written in Blood",
-    "FirstSubmitted": 1798086486,
-    "LastModified": 1798630634,
-    "Maintainer": "hyper_puncher",
-    "Name": "blood-lang-git",
+    "Description": "Secrets scanner for git repositories, files and directories (development version)",
+    "FirstSubmitted": 1798666042,
+    "LastModified": 1798666042,
+    "Maintainer": "Hering",
+    "Name": "betterleaks-git",
     "NumVotes": 1,
-    "PackageBase": "blood-lang-git",
+    "PackageBase": "betterleaks-git",
     "Popularity": 1.0,
-    "URL": "https://blood-lang.org",
-    "Version": "0.0.21.r202.g339a341-2"
+    "URL": "https://github.com/betterleaks/betterleaks",
+    "Version": "2.0.3.r89.g45718e1-1"
    },
    {
     "Description": "Small C11 compiler using QBE as backend",
@@ -2889,9 +2853,45 @@
     "Popularity": 1.0,
     "URL": "https://github.com/opsengine/cpulimit",
     "Version": "113.f4d2682-1"
+   },
+   {
+    "Description": "Pretty and fast csv viewer for cli with cjk/emoji support (development version)",
+    "FirstSubmitted": 1603187028,
+    "LastModified": 1798412480,
+    "Maintainer": "fbf-prog64",
+    "Name": "csview-git",
+    "NumVotes": 2,
+    "PackageBase": "csview-git",
+    "Popularity": 1.0,
+    "URL": "https://github.com/wfxr/csview",
+    "Version": "1.3.4.r30.gcb2178a-3"
+   },
+   {
+    "Description": "Music player for local libraries, YouTube Music and Navidrome, Subsonic and Jellyfin servers, in the style of Dux Shell (latest master)",
+    "FirstSubmitted": 1797470775,
+    "LastModified": 1798682279,
+    "Maintainer": "Conava",
+    "Name": "dux-music-git",
+    "NumVotes": 1,
+    "PackageBase": "dux-music-git",
+    "Popularity": 1.0,
+    "URL": "https://github.com/duxlabs-dev/dux-music",
+    "Version": "0.1.1.r5.g5026847-1"
+   },
+   {
+    "Description": "High-performance JSON to GRON (greppable, flattened JSON) converter (development version)",
+    "FirstSubmitted": 1685775220,
+    "LastModified": 1798277835,
+    "Maintainer": "kseistrup",
+    "Name": "fastgron-git",
+    "NumVotes": 1,
+    "PackageBase": "fastgron-git",
+    "Popularity": 1.0,
+    "URL": "https://github.com/adamritter/fastgron",
+    "Version": "0.7.7.r15.gfce9149-1"
    }
   ]
  },
- "generated": "2026-12-30T12:55:44Z",
+ "generated": "2026-12-31T13:14:13Z",
  "source": "https://aur.archlinux.org/packages-meta-ext-v1.json.gz"
 }
